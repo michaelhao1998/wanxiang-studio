@@ -1,0 +1,445 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0d151c"><title>万象洞天 · 主策划工作台</title><style>*{box-sizing:border-box}html{color-scheme:dark;--bg:#0c131a;--base:#101c24;--fg:#e7edeb;--line:#263741;--mut:#9aafb6;--green:#86dcc4;--gold:#eac588;--side:226px;--serif:"Songti SC","STSong","SimSun",serif}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.72 "Microsoft YaHei UI","PingFang SC",sans-serif}button,input,textarea,select{font:inherit;color:inherit}a,button{color:inherit;text-decoration:none;cursor:pointer}button{background:none;border:0;padding:0;text-align:inherit}a:hover,button:hover{color:var(--green);border-color:#4a7d76}button,a{transition:color .18s,background .18s,border-color .18s}h1,h2,h3,h4,p{margin:0}h1,h2,h3,.brand,.serif{font-family:var(--serif)}h1{font-size:34px;letter-spacing:2px;line-height:1.4}h2{font-size:23px;line-height:1.4}h3{font-size:19px}small,.mut,footer{font-size:12px;color:var(--mut)}p{color:#c3d0d3}p+p{margin-top:11px}strong{font-weight:600}svg{flex:none}b{font-weight:600}em{font-style:normal;color:var(--gold)}:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+aside{width:var(--side);position:fixed;top:0;bottom:0;left:0;background:#0e1820;border-right:1px solid var(--line);display:flex;flex-direction:column;z-index:5}.brand{display:flex;align-items:center;gap:12px;font-size:22px;line-height:1.35;font-weight:bold;letter-spacing:2px;padding:21px;color:#f4dfb7}.brand small{font:11px/1.6 "Microsoft YaHei",sans-serif;letter-spacing:4px;display:block;margin-top:3px}nav{padding:4px 13px 30px;overflow:auto;scrollbar-width:thin;scrollbar-color:#324450 transparent}nav a,#storage{display:flex;align-items:center;gap:12px;border-radius:6px;padding:8px 13px;color:#bad0d5;min-height:40px}nav a.active{background:#193335;color:var(--green);box-shadow:inset 2px 0 var(--green)}nav a:hover{background:#15262e}nav a i{display:inline-flex;width:17px;justify-content:center;font-style:normal;font-size:17px}nav a small{margin-left:auto}nav summary{cursor:pointer;color:#91a6ae;font-size:12px;letter-spacing:2px;padding:15px 10px 6px}nav details:first-of-type{border-top:1px solid var(--line);margin-top:17px}nav details a{font-size:13px;padding:5px 12px;min-height:34px}nav details a i{font:11px Georgia;color:#6f888f}#storage{font-size:12px;padding:17px 22px;gap:9px;margin-top:auto;border-top:1px solid var(--line);color:var(--mut)}#storage:before,.dot:before{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--green);box-shadow:0 0 9px #76ebc162}.page{margin-left:var(--side)}header,.row,.bar,.flex,.search,.actions{display:flex;align-items:center;gap:12px}header{position:sticky;top:0;background:#0c141bf5;border-bottom:1px solid var(--line);height:64px;z-index:3;padding:0 3.4%}#crumb{color:#b3c4ca;font-size:13px}#crumb i{color:#485f6c;padding:0 10px}.search{margin-left:auto;width:245px;background:#111f28;border:1px solid var(--line);border-radius:7px;color:var(--mut);padding:7px 11px;font-size:12px}kbd{margin-left:auto;font:11px monospace;border:1px solid #354a56;padding:2px 4px;border-radius:4px}.mobile{display:none}.tool,.primary,.soft,select{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:7px 14px;border:1px solid #354953;background:#15232c;border-radius:6px;font-size:13px;white-space:nowrap}.primary{color:#102320;background:var(--green);border-color:transparent;font-weight:600}.primary:hover{background:#b5edda;color:#102320}.soft{background:#0d1924aa}.actions{flex-wrap:wrap;gap:8px}.bar{justify-content:space-between;flex-wrap:wrap}.row{flex-wrap:wrap}.kicker,.tag{font-size:12px;color:var(--green);letter-spacing:1.8px}.tag{display:inline-block;letter-spacing:.4px;padding:2px 9px;background:#1d3636;border-radius:4px}.gold{color:var(--gold)}.tag.gold{background:#3a3024}
+main{max-width:1430px;margin:auto;padding:26px 3.4% 70px}.hero{position:relative;overflow:hidden;isolation:isolate;min-height:275px;padding:34px 4%;border:1px solid #364953;border-radius:12px;background:#0e1c27;display:flex;align-items:center}.hero img{position:absolute;z-index:-2;width:75%;height:100%;right:0;top:0;object-fit:cover;object-position:50% 53%}.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0e1b25 12%,#0e1b25fa 24%,#0e1b2599 42%,transparent 70%),linear-gradient(0deg,#07111ba6,transparent 50%)}.hero h1{font-size:clamp(40px,4.2vw,68px);letter-spacing:.13em;margin:7px 0 3px;color:#fff1d1}.hero p{font-size:16px;letter-spacing:1px;color:#e3ebe9;text-shadow:0 2px 4px #000}.hero .actions{margin-top:25px}.credit{position:absolute;right:16px;bottom:12px;color:#d0dedf;font-size:12px;background:#091722b8;border-radius:4px;padding:3px 8px}.grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(305px,1fr);gap:20px;align-items:start}.panel{background:var(--base);border:1px solid var(--line);border-radius:10px;padding:22px;min-width:0}.space{margin-top:21px}.section{margin:28px 0 14px}.line{height:4px;background:#23353f;border-radius:8px;overflow:hidden;margin:15px 0}.line i{display:block;height:100%;background:var(--green)}.stages{display:grid;grid-template-columns:repeat(5,1fr);background:#101c24;border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:18px 0;gap:1px}.stages a{padding:14px 8px 14px 16px;display:flex;gap:12px;align-items:center;border-right:1px solid var(--line)}.stages a:hover,.stages .current{background:#172d31}.stages span{font:23px Georgia;color:var(--mut)}.stages .current span,.accent,.link{color:var(--green)}.stages b{font-size:13px;display:block}.stages small{display:block;font-size:11px}
+.route{display:flex;align-items:center;margin:20px 0 15px;color:#c5d5d6;font-size:13px;gap:8px}.route i{height:1px;flex:1;background:#415761}.route b:before{content:'◇';color:var(--gold);margin-right:6px}.choices,.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.choice{position:relative;padding:0 0 12px;overflow:hidden;border:1px solid #31444f;border-radius:7px;background:#101922}.choice.chosen{border-color:var(--green);background:#142a2b}.choice:last-child.chosen{border-color:var(--gold);background:#292421}.choice img{width:100%;aspect-ratio:2.25;object-fit:cover;display:block;margin-bottom:9px}.choice h3,.choice p{padding:0 13px}.choice p{font-size:12px;color:#bbcbce}.choice h3{font-size:17px}.choice h3:after{content:'○';float:right}.choice.chosen h3:after{content:'✓'}.hint{background:#0b171e;border-left:2px solid #456e6e;padding:12px 15px;font-size:13px;line-height:1.85;color:#c3d3d7;margin-top:15px}.tick{display:flex;gap:10px;padding:11px 0;border-bottom:1px solid var(--line);align-items:center;font-size:13px}.tick a{white-space:nowrap;color:var(--mut);margin-left:auto;font-size:12px}.tick label{flex:1;cursor:pointer}.tick input{appearance:auto;width:16px;height:16px;accent-color:var(--green);cursor:pointer;flex-shrink:0}.tick input:checked+label{color:var(--mut);text-decoration:line-through}.tick a:hover{color:var(--green)}
+.head{margin:6px 0 25px}.head h1{margin:8px 0}.head p{max-width:810px;font-size:15px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.tabs button{color:var(--mut);padding:5px 12px;border-radius:5px;font-size:13px}.tabs .on{color:var(--green);background:#1c3637}.listitem{display:grid;grid-template-columns:38px minmax(125px,1fr) 3fr 94px 22px;gap:12px;align-items:center;padding:14px 8px;border-bottom:1px solid var(--line)}.listitem:hover{background:#12232c}.num{font:italic 17px Georgia;color:var(--gold)}.listitem p{font-size:13px}.listitem small{text-align:right}.prose{line-height:1.95}.prose h3{margin:18px 0 8px;color:#f1dbb5}.prose h3:first-child{margin-top:0}.prose p{white-space:pre-wrap}.prose a{color:var(--green)}.largepic{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border-radius:7px}.photo{width:100%;position:relative}.photo:hover{filter:brightness(1.13)}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:11px 10px;border-bottom:1px solid var(--line);text-align:left}td:first-child,th{white-space:nowrap;color:var(--gold)}th{font-weight:400;color:var(--mut)}td:last-child{min-width:210px}textarea,input[type=text]{background:#0b151c;border:1px solid #354650;border-radius:6px;padding:10px 13px;display:block;width:100%;resize:vertical}textarea{margin:12px 0;min-height:110px}textarea:focus,input:focus{border-color:var(--green)}.sticky{position:sticky;top:84px}.stack>*+*{margin-top:14px}.tagline{padding:16px 0;border-bottom:1px solid var(--line)}footer{margin-top:34px;border-top:1px solid var(--line);padding-top:16px}dialog{background:#111f29;color:var(--fg);border:1px solid #374d58;border-radius:12px;width:min(600px,93vw);padding:22px;max-height:91dvh}dialog::backdrop{background:#030810cf;backdrop-filter:blur(6px)}dialog.light{width:min(1400px,96vw)}dialog.light img{width:100%;max-height:72vh;object-fit:contain}.icon{font-size:22px;line-height:1;padding:4px 8px}.result{display:block;padding:10px 0;border-bottom:1px solid var(--line)}#results{max-height:55vh;overflow:auto}#toast{display:none;position:fixed;bottom:28px;left:50%;transform:translateX(-50%);background:#d2f4e6;color:#132622;z-index:10;border-radius:7px;padding:8px 15px}.empty{padding:16px 0;color:var(--mut)}[id^=phase]{scroll-margin-top:80px}
+@media(max-width:1140px){html{--side:198px}.grid{grid-template-columns:1fr}.sticky{position:static}.brand{padding:18px 12px}.stages a{padding:10px 8px;gap:6px}.stages span{font-size:16px}.hero{min-height:245px}}
+@media(max-width:880px){html{--side:0px}.mobile{display:block}aside{display:none;width:246px}.open aside{display:flex}.open #veil{position:fixed;inset:0;background:#03090bc9;z-index:4}header{padding:0 14px}.listitem{grid-template-columns:28px 1fr auto}.listitem p{grid-column:2/4}.listitem small{grid-row:1;grid-column:3}.listitem i{display:none}.search{width:auto}.panel{padding:17px}}
+@media(max-width:640px){header{height:56px;gap:7px}.search span,kbd,#crumb i,#crumb .parent{display:none}.hero{padding:145px 16px 19px;align-items:end}.hero img{width:100%;height:78%;object-position:center top}.hero:before{background:linear-gradient(0deg,#0e1b25 15%,#0e1b25e8 33%,transparent 73%)}.hero h1{font-size:35px}.hero p{font-size:13px}.hero .actions{margin-top:14px}.credit{bottom:auto;top:9px;right:9px;font-size:10px}.hero .kicker{font-size:10px}.stages a{padding:8px 2px;text-align:center;display:block}.stages b{font-size:11px}.stages small{font-size:10px}.two{grid-template-columns:1fr}.choices{gap:8px}.choice h3,.choice p{padding:0 8px}.choice h3{font-size:15px}.choice p{font-size:11px}.choice img{aspect-ratio:1.65}.route{font-size:12px;gap:4px}.panel{padding:14px}.grid{gap:14px}main{padding-top:15px}.tool{padding:7px 10px}h1{font-size:29px}h2{font-size:20px}.tick{gap:6px}.tick a{font-size:11px}.flex{gap:6px}.tabs{gap:2px}.tabs button{padding:5px 8px}.head p{font-size:14px}.bar{gap:9px}.sticky{top:65px}}
+.pathmap{display:grid;justify-items:center;gap:9px;padding:20px 2px;background:radial-gradient(ellipse at center,#172f35,#0b141b);color:var(--mut);font-size:13px;border-radius:6px}.mapcell{display:inline-block;padding:6px 15px;border:1px solid #3b5360;border-radius:5px;background:#172632;color:#dce8e9}.mapcell.accent{color:var(--green);border-color:#487a72}.mapcell.gold{color:var(--gold);border-color:#7f623f}.mapcell:hover{background:#24434a}textarea,.prose p,.result{overflow-wrap:anywhere}@media(max-width:500px){.mapcell{padding:6px 8px}}
+.quick,.kinds,.numbers,.lootgrid,.sliders,.scopeGrid{display:grid;gap:10px}.quick,.kinds{grid-template-columns:repeat(5,minmax(0,1fr));margin:17px 0}.quick a,.kinds button,.lootgrid>div,.numbers>div{padding:14px 16px;background:linear-gradient(115deg,#172930,#10202a);border:1px solid #2e454f;border-radius:7px}.quick a:hover,.kinds button:hover,.kinds button.selected{background:#1a393b;color:var(--green);border-color:#56917e}.quick b,.quick small,.numbers b{display:block}.quick b{font-size:15px;color:#ceeae2}.quick small{margin-top:4px;color:#adbec1}.kinds button{text-align:center;padding:9px 4px;font-size:13px}.kinds{gap:7px}.filters{display:flex;align-items:center;gap:8px;margin:12px 0 18px;flex-wrap:wrap}.filters input[type=text]{flex:1;min-width:180px;padding:7px 12px}.spread{display:grid;grid-template-columns:minmax(255px,.8fr) minmax(0,1.7fr);gap:16px;align-items:start}.spread .panel{padding:18px 20px}.spec{display:grid;grid-template-columns:95px 1fr;gap:10px;padding:12px 0 0;border-top:1px solid var(--line)}#record{scroll-margin-top:72px}.spec small{padding-top:2px;color:var(--gold)}#shelfList{margin-top:12px;max-height:65vh;overflow:auto;scrollbar-width:thin}#shelfList button{display:flex;align-items:center;justify-content:space-between;gap:4px;padding:11px 8px;border-bottom:1px solid var(--line);width:100%;overflow-wrap:anywhere}#shelfList small{white-space:nowrap}#shelfList .sel{background:#1a373b;color:var(--green);border-left:2px solid currentColor}.numbers,.scopeGrid{grid-template-columns:repeat(3,minmax(0,1fr))}.numbers>div{padding:9px 13px}.numbers b{font-size:18px;color:var(--gold)}input[type=number]{width:100%;background:#0a1720;border:1px solid #304955;padding:7px 10px;border-radius:5px}#seed{width:105px}.result{width:100%}#recordForm textarea{min-height:63px;margin:5px 0}#recordForm label{display:block}#recordForm label,#recordForm input{font-size:13px}.lootgrid{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:16px}.lootgrid p{font-size:13px}.lootgrid h3{margin:7px 0}.scopeGrid label{display:flex;justify-content:space-between;align-items:center;gap:6px;border-bottom:1px solid var(--line);padding:6px}.sliders{grid-template-columns:repeat(2,1fr)}input[type=range]{display:block;width:100%;accent-color:var(--green)}.sliders output{color:var(--gold)}.tool,.primary{white-space:normal;overflow-wrap:anywhere}.panel,.panel *{min-width:0;overflow-wrap:anywhere}select{white-space:nowrap}.hero{min-height:260px}.hero img{object-position:50% 54%}.quick+.stages{margin:10px 0 20px}.prose h3{font-size:20px}.prose p{line-height:2}.prose td,.prose th{overflow-wrap:normal}#record h1{font-size:29px}.sticky{max-height:calc(100vh - 90px);overflow:auto}.numbers label{font-size:12px}
+@media(max-width:1150px){.scopeGrid,.lootgrid{grid-template-columns:1fr 1fr}.quick a{padding:11px}.quick b{font-size:13px}.sticky{max-height:none;overflow:visible}.spread{grid-template-columns:245px minmax(0,1fr)}.spread .panel{padding:13px}}
+@media(max-width:880px){.spread{grid-template-columns:1fr}#shelfList{max-height:240px}.quick{gap:5px}.quick b{font-size:12px}.quick a{padding:8px}.spec{grid-template-columns:80px 1fr}}
+@media(max-width:640px){.scopeGrid,.sliders{grid-template-columns:1fr}.quick{grid-template-columns:repeat(6,1fr)}.quick a{grid-column:span 2}.quick a:nth-child(n+4){grid-column:span 3}.kinds{grid-template-columns:repeat(2,1fr)}.quick small{font-size:10px}.numbers>div{padding:8px}.lootgrid>div{padding:11px}.kinds button{padding:5px}.filters input[type=text]{flex-basis:100%}.spec{grid-template-columns:1fr;gap:3px}#shelfList{max-height:203px}.panel h3{font-size:17px}.hero img{object-position:center top}.numbers label{font-size:11px}#crumb{font-size:12px}.panel .tag{font-size:11px}.panel .tool{font-size:12px}.quick+.stages{display:none}}
+</style></head><body>
+<aside id="side"><a class="brand" href="#home"><svg viewBox="0 0 52 52" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M26 2 43 9 50 26 43 43 26 50 9 43 2 26 9 9Z M26 7 45 26 26 45 7 26Z"/><path d="m8 33 10-10 4 4 7-12 14 18H8m8 4h20m-16 4h12"/><circle cx="19" cy="17" r="2.6" fill="currentColor"/></svg><span>万象洞天<small>主策划工作台</small></span></a><nav id="nav"></nav><button id="storage" data-do="backup"></button></aside>
+<div id="veil" data-do="menu"></div>
+<div class="page"><header><button class="mobile icon" data-do="menu" aria-label="目录">☰</button><span id="crumb"></span><button class="search" data-do="find"><svg width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>搜索策划与法宝</span><kbd>Ctrl K</kbd></button><button class="tool" data-do="backup">备份与导出</button></header>
+<main id="main"></main></div><dialog id="modal"></dialog><div id="toast" role="status"></div>
+<script>const pics=["art-02-0.webp","art-02-1.webp","art-02-2.webp","art-02-3.webp","art-02-4.webp","art-02-5.webp","art-02-6.webp"],baseline={"guns":[{"id":"G0","pool":"starter","B":"青锋剑","pattern":"直射","damagePerHit":10,"countPerTrigger":1,"interval":0.26,"magazine":10,"reload":0.9,"speed":23,"range":16,"rule":"仅作保底，不入箱"},{"id":"G1","pool":"direct","B":"碎星剑阵","pattern":"扇射","damagePerHit":7,"countPerTrigger":6,"interval":0.62,"magazine":5,"reload":1.25,"speed":22,"range":8,"rule":"全角42度，近身全中可击倒普通枪手"},{"id":"G2","pool":"direct","B":"穿云金梭","pattern":"穿透","damagePerHit":36,"countPerTrigger":1,"interval":0.68,"magazine":4,"reload":1.15,"speed":32,"range":20,"rule":"最多贯穿3个目标，同一发对每个目标只结算一次"},{"id":"G3","pool":"direct","B":"三叠飞针","pattern":"连射","damagePerHit":11,"countPerTrigger":3,"interval":0.36,"magazine":7,"reload":1,"speed":24,"range":15,"rule":"一组扣一格，每隔0.065秒一发，锁定起始方向"},{"id":"G4","pool":"trick","B":"归月轮","pattern":"回程","damagePerHit":18,"countPerTrigger":1,"interval":0.48,"magazine":6,"reload":1.05,"speed":18,"range":7,"rule":"到达射程或碰墙后飞向射手回程开始时的位置，去回各可伤害同一目标一次，回程碰墙终止"},{"id":"G5","pool":"trick","B":"回音金环","pattern":"弹墙","damagePerHit":24,"countPerTrigger":1,"interval":0.45,"magazine":6,"reload":1.1,"speed":20,"range":22,"rule":"触墙最多反射2次，每次反射后伤害+8，碰敌消失"},{"id":"G6","pool":"trick","B":"伏雷符","pattern":"延爆","damagePerHit":12,"countPerTrigger":1,"interval":0.5,"magazine":5,"reload":1.2,"speed":18,"range":12,"rule":"命中时造成直击伤害，在落点停留0.55秒后半径2.2米爆炸，额外26伤害，碰墙或到射程也可引爆，不伤玩家"}],"enemies":[{"id":"E1","B":"摄魂钉修士","hp":36,"attack":"瞄准0.6秒后发射单发，弹速6，每2秒一轮","factionB":"魔道修士"},{"id":"E2","B":"裂甲魔犼","hp":52,"attack":"亮直线0.75秒后沿锁定方向冲5米，停顿1.2秒","factionB":"魔物"},{"id":"E3","B":"赤翎妖修","hp":28,"attack":"横移后扇射3枚，弹速4.5，间隔2.6秒","factionB":"妖修"}]};
+const groups=['项目设定','战斗与夺宝','洞天与探索','众生与遭遇','制作与发行'];
+const stages=['基线复测','战斗与首匣','探索与择阵','两路与首领','试玩验收'];
+const topics=[];
+function add(group,id,title,step,brief,base,scope,next,test,links){
+topics.push({group,id,title,step,brief,base,scope,next,test,links:links.split(' ')})}
+add(0,'vision','策划总纲',0,'夺宝散修闯入一件失控的上古法宝。开匣决定打法，打法改变去路，活着带出下一局的可能。','v0.9《听雨客栈》已转为纯修仙俯视角 3D 射击。每局走四个战区，有三次开匣机会。双世界留在旧原型。','玩家以鼠标瞄准，边走边射，翻滚穿过弹缝。短局先按 10–15 分钟试排，开场一分钟内争取让第一件怪法宝上手。\n体验顺序为闯入、清房、开匣、试招、回头搜刮、看阵择路、以战养战、挑战守门者。玩家可以为了一把怪武器放弃最稳的去路。\n七分认真放在空间、角色动机和生死规则，三分荒诞集中在法宝的用法。目标玩家喜欢动作躲避、临场换招和晒意外组合。','先扩充同一洞天的房间和怪法宝。跨世界、工作室创始人、交替穿越留作独立远期企划。万象洞天是设定与工作代号，产品名待定。','试玩者离开后能讲出一件法宝的独特用法，也能说出为什么想走另一条路。若只记得画面，先改首匣。','lore weapons travel qa')
+add(0,'lore','世界与故事',0,'洞天的主人早已不在，洞天却还在照章办事。','旧版以送灯、过客栈和登剑台串联，万象洞天尚未进入游戏。','上古修士收拢各宗遗迹炼成万象洞天。器灵至今仍在执行藏、试、封三条旧令。药圃、铸室和镇魔牢被它当作可拆换的匣子，每次开启重新拼接。\n玩家是没师门兜底的夺宝散修。入门时留一盏命灯，身死便由灯引回魂魄，洞内所得归还洞天。击退守门者可取走一枚器谱拓印，首版仅作结算纪念。\n开场只留一句碑文「入者留灯，出者留名」。一具捏着两张相反地图的枯骨解释重排，一排被钉在地上的影子预告异变。','器灵既封魔也护宝，后来发现它把活人也当成藏品。NPC 各自对旧令有所误读，图鉴用目击短句补足真相。','跳过所有文本仍可开匣、选阵和重试。能从命灯和回收动画读懂死亡损失。','glitch npc unlock')
+add(0,'art','美术与镜头',1,'清秀的散修，轮廓不对劲的妖物，一座比人古老得多的洞府。','已有立体场景和早期模型。三张方向图属于美术目标，当前原型与目标有差距。','沿用 D 的清秀造型与 C 的高位战斗镜头，俯角从 55° 试起。青白短袍、束发、暖黄飘带做玩家识别点。手势和悬浮器物比衣褶更重要。\n移宫殿用倒悬石像、粗锁链与青橙阵光交代尺度。药圃用湿石、荧花和偏冠鹿角。炉室只让影子做出与主人不同的动作。\n背景压暗，地面中灰，弹体最亮。敌弹红芯带白边，我方青色短尾，危险区斜纹加收口，交互物金色菱标。遮挡前景淡出，减闪时保留轮廓。','先做一处完成度足够高的移宫殿。第二批制作药圃植被和炉室动态影戏，再评估复杂体积光。','以移动镜头、灰度截图和减闪模式复核。普通敌人、可通行边缘、陷阱起手和敌弹同时可读。','ui sound level perf')
+add(1,'combat','战斗与操作',1,'移动和瞄准独立。危险要能看见、能躲开，躲完要有反击窗口。','WASD 移动，左键施放，空格翻滚，G 剑围。配置为 6 生命、移速 6.4 米/秒。翻滚 3.4 米历时 0.34 秒，无敌区间 0.03–0.25 秒，从起手算冷却 0.78 秒。','首轮保留基准数值。空场测移动转向，柱阵测贴墙翻滚，混战测敌弹擦身。开火用短促抬手、器身后坐和落点碎光传达轻重。\nG 在 5.8 米内清弹并保护 0.32 秒，下一次施法延迟 0.35 秒留下半伤回响。每个新战斗房一层，回访不刷新。地刺和撞击不被清掉。','命中停顿和手柄振动按法宝单独调。近身格挡只作为特殊法宝，不再增设常驻攻击键。','连试侧滚、顶墙、翻滚换器及受击。穿过弹线与撞向障碍结果一致，敌弹清除和陷阱预警互不覆盖。','loadout enemy ui')
+add(1,'loadout','携带与灵力',1,'把玩家的注意力留给下一件法宝。','青锋剑常驻并无限回气，三格战利品。R 回气，滚轮或 1–4 切换，Q 短按快切，按住 0.2 秒展开法器匣并减速。','继续用保底剑加三格，不设头甲、套装槽和多条强化树。每件掉落法宝独立灵力，满匣外有三匣储备。换出保留精确余量，空匣提示 R，彻底耗尽仍可入炉。\n主动切换由玩家决定。耗尽时提示 Q 切回可用法宝，全部耗尽时指向青锋剑。保底剑不占抽取池、不计入炼器材料。','试玩后决定能否隐藏保底剑或让它变成空手指诀。单件主动秘宝先保留设计位，避免和 E、G 争键。','两件法宝交替回气，取消换器不吞灵力。耗尽所有战利品仍可通关。回头和传阵不免费装填。','weapons forge ui')
+add(1,'weapons','法宝图鉴',1,'一件好法宝，应当能让人换一种走位。','七件法器的基准数值来自 v09 目录内 prototype.json 的 guns。下表只列修仙侧。','沿用七件，新增两件首匣候选。鹅剑仙沿瞄准线吐剑，每第三发会追着最近有标记的妖物拐弯。镇山砖短蓄力后砸地，贴墙二次崩碎。\n两件都要从远景辨认。鹅伸脖子再吐剑，砖落地带一圈方形尘印。移动、射击、回气沿用统一输入。','千年王八借壳反弹，师父的拖鞋追着逃跑的敌人，赝品万剑诀只召出一把很忙的剑，天劫体验券把雷落在持有者旧位置。少量现代彩蛋留到隐藏解锁。','只给试玩者 30 秒，不读说明也能看出鹅追敌、砖靠墙。新武器不能靠改颜色和伤害充数。','loot combos loadout')
+add(1,'loot','宝箱与掉落',1,'开匣是每局主角。先保证好玩，再让运气决定这局怎么打。','首匣从三件直攻中取一，二匣从三件机关中取一，第三匣抽未出现项。拾取回一格生命，末匣可放弃补灵。','首匣等权抽鹅剑仙或镇山砖，二匣等权抽碎星剑阵、穿云金梭、三叠飞针。两路第三匣都从归月轮、回音金环、伏雷符中抽一。F 开、再 F 拿，拾取回复 1 格且不超过上限。\n种子分别驱动房间、宝匣和炼器。开匣即记为已见，离房不重抽。漏拿可在传阵前取回。第三匣拿或按 E 放弃均给缺灵最多的一件补一匣，平手按格序，满灵不溢出。','首匣池扩大后采用连续未见保护，普通箱、风险箱、隐藏箱按行为区别。先看试用率再考虑稀有度。','相同种子重复开匣结果一致。开匣离开再返回物件仍在，拾取、回血、补灵各最多一次。','weapons forge level')
+add(1,'combos','奇物与组合',3,'组合由玩家发现，满足条件就生效。','现有剑围回响可作为效果触发的参考，未见独立奇物组合系统。','只做一件自动携带的奇物「余音铃」，在异变中击碎影子获得。每次回气完成后，下一发在落点引发一道小回响。\n鹅剑仙触发时，鹅叫会给附近敌人一起挂标。镇山砖触发时，回响改为朝最近的墙再崩一排碎砖。其他法宝获得基础小震波。额外攻击不能递归触发。','灵兽和符箓可按功能归到法宝或自动奇物。图鉴只在触发后点亮配方，不迫使玩家查表。','一匣一次，换器不复制，回响不触发回响。验证基础效果和两种特例各一次。','glitch weapons ui')
+add(1,'forge','炼器与回收',3,'两件打空的法宝也值一次期待。','原型可补灵，暂无炼器。','橙阵清房、开第三匣后进入炉室。任选两件非保底法宝，耗尽也算，换一件未见过的满灵法宝。界面先预览将消耗的两件和产出类型，二次确认才扣。\n同一炉只服务一次。材料不足或想保留武器可改为免费补一件一匣，全部满灵时可直接离开。候选为空也走补灵，绝不先吞材料。','再加单件熔解换灵石，或借影换器。后者可免一件材料，但影子会在下间索债，战胜后回赠奇物。','测试 0、1、2、3 件材料，取消、双击、满灵和空池。提交后只发生一次交易，重进不刷新。','economy loot event')
+add(1,'economy','商店与资源',-1,'先用灵力和生命让选路有价值。商人等玩家确实想买东西再来。','当前只有生命、灵力、剑围和引灯相关资源。','首版不设货币。治疗来自拾取和青阵，补给来自末匣或橙阵。记录到首领前的剩余生命、有效法宝和灵力。','试算每个普通战斗房给 6 灵石，三房共 18。熔一件得 5，一匣 8，一血 12，换一件未知法宝 22。一局只能择一类大消费，售卖不可循环套利。','首版核对无商店也不会因缺弹卡死。以后核对最穷路线和最高回收额，不靠刷回访房买空商店。','forge loadout qa')
+add(1,'unlock','解锁与局外',-1,'发现新东西比永久加伤更值得再来一局。','原型结算可重开，未实现持久养成。','首版全池开放。结算展示本局遇到、拾取、使用、炼掉的法宝与路线，重开清零。器谱拓印只作演出，不暗示永久保存。','用砖击碎三处禁墙解锁赝品万剑诀图纸。图纸进候选池，下一局仍要找到它。保留图鉴、怪谈和挑战记录，死亡清背包与临时资源。','同一轮首次发现只记一次。再开不会带回法宝、奇物和异变标记。','loot save qa')
+add(2,'level','地牢与房间',2,'小秘境内连续探索，可回头。跨秘境靠传送阵，确认后单向前进。','旧路线为问剑渡、听雨客栈或洗剑池、望月长廊、悬霄剑台。每局四战区八波共 26 名敌人，支路开战后锁线。F10 漫游不含战斗。','七处空间，每趟六处。留灯渡教学战与第一匣 → 回廊第二战与第二匣 → 移宫殿选阵 → 听铃药圃或铸室战场与第三匣 → 照壁前庭 → 封门台。前三处相通，后段支路和前庭也相通，入首领门后封场。\n回廊用折角和半墙切割射线，短边能绕，长边能拉扯。战中临时封门，清场后开双向门。地面连续铺纹指向上一间，传送才改变建筑材质。\n房态分别保存已清、已开奖、掉落实体、机关、奖励和剑围消耗。回访只恢复现场。','加入环路、隐藏偏室和跨屏大房。房间尺度随战斗职责变化，先保证玩家能看到下一处可躲位置。','第一匣悬置，清第二房后折返领取。回廊不刷怪、不补剑围、不重置陷阱奖励。','generation travel traps')
+add(2,'generation','随机生成',2,'骨架手工设计，意外发生在局部。','地图固定，宝匣有随机性。','首版固定房间顺序，回廊在 L 形与双柱两套掩体中选一。怪群在预设编队中取一。房间与掉落用独立随机序列，关卡记录 seed 和模板 ID。\n优先检查入口、出口、可领取奖励和翻滚落点。模板缺失则回退双柱布局。过阵后只实例化所选支路。','把空间做成有方向、门宽和掩体预算的插槽。连接失败时换模板，超过次数回退预制路径。商店和炉子按拿到的资源检查可用性。','同种子、同版本和同路线可复现。改掉落表不改变房间。遍历模板均可走到两阵，且不会在出生点吃弹。','level save qa')
+add(2,'travel','传送与地图',2,'阵前透露机会，阵后保留惊喜。','原型有暂停山道图和锁线岔路，没有传送阵二选一。','移宫殿左阵莲纹、右阵炉纹。青阵显示「取莲可回两血，守兽会醒」，橙阵显示「两器炼一，可改补灵」。显示生命与可用材料数量，不剧透敌人编队和法宝结果。\nF 查看，确认入阵，Esc 退出。提示遗留物与无法返回，再确认才锁支路。目标未加载成功则恢复原地，转场期间不受击。\n地图区分已清、未取、当前位置和已封。进前庭后可回支路补领，首领门前再次提示未取。','后续阵眼可能偏移一条规则，提前有碎纹提示。允许少数稀有道具窥视下一间。','两阵各试取消与确认。拒绝后可回头，选定后另一端不可达。出生点无重叠，地图与实景一致。','level loot ui')
+add(2,'traps','禁制与陷阱',3,'陷阱是一种玩家也能使用的武器。','可利用桌子、炉鼎截弹和阻挡冲刺。','只做一套方格地刺。先亮边，再收纹，0.9 秒后刺起，持续 0.3 秒。伤玩家一格，妖兽冲入则硬直 1.2 秒。每次发动对同一目标只结算一次。\n药圃第一次在空地示范，首领战沿用。始终保留一条不靠翻滚也能走的路。安全入口、交互点和奖励落点不刷地刺。','禁剑回廊会记录上一次攻击方向，下一拍从相反方向还击。合印室让玩家借回响同时点灯。','静音时能识别预警，关闭闪光仍能读出时机。将鹿引到刺上可稳定造成破绽。','boss enemy art')
+add(2,'glitch','洞天异变',3,'Glitch 留在洞天内部。旧令发生冲突时，影子会擅自动手。','旧版切界已停用。现有剑围有延迟重放，新异变暂未实装。','只做「迟影」。前庭的镜面先演示影子慢一拍，触碰铜镜前明示风险与余音铃，也可直接去首领门。\n接受后影子固定在旧落点，记录玩家开火方向，以虚线预告 1.2 秒后回射一枚敌弹，最长每 2 秒记录一次。三次命中影核即结束，清残弹、发铃、熄镜。\n以基础弹代替完整复制法宝，不重放连锁效果。失败按正常死亡结算。','后续可让门走错地方、影子抢先行动或禁制反转。每室最多一条异变，出现前先教规律。','跳过可通关，打破影核后无遗留伤害。停火不生成弹，重复进出不能复制铃。','event combos combat')
+add(3,'enemy','怪物与编队',1,'妖修控角度，魔物逼走位，魔道修士封直线。','三类敌人已有基础行为与血量配置，见下表。','留灯渡先单独展示一名钉修，再来一犼一修。回廊用两名钉修加一犼，或一名赤翎加一犼。药圃和铸室各复用一组组合，清完才开放奖励。\n妖修用过长的翎翅，魔犼前重后轻，钉修袖子比身躯长。红线代表冲锋，三瓣风纹代表扇射。首轮最多三名同时主动攻击，避免钉射和冲锋预警同帧结束。','魂幡侍者把尸身变成追踪火。先破幡或引火撞柱都可解。精英只加一条可识别规则。','无名称和血条也能从动作认出三种威胁。镜头外不突然发射无预警攻击。','combat boss traps')
+add(3,'boss','首领设计',3,'封门台的守印兽把玩家刚学会的几件事放在一起考。','旧剑台是两波杂兵。配置保留旧首领字段，不算独立首领已可玩。','首领「衔印犼」复用魔犼骨架，巨大青铜印压在嘴里。前半场亮线冲锋，撞柱会掉印并硬直。印落处发一圈有缺口的弹，缺口正对撞击前的方向。\n半血以下增加一列地刺。先收纹再冲锋，引它踩刺可延长输出窗口。先用 420 血、撞停 1.5 秒、踩刺额外 1.2 秒试算。切阶段不锁血，不叠新怪。\n击破后熄灭地刺、清弹、结算。两条路线共用这一场。','第二只首领再考虑古魔附体、变形或多层空间。优先让首领掉落能改变下一局的器谱线索。','青锋剑单独可打通，两支路均能结算。玩家能主动诱导一次撞柱或踩刺。死亡与击杀同帧只结算一次。','traps combat qa')
+add(3,'npc','NPC 与任务',3,'每个人都有一条不太对劲的规矩，懂了规矩就能做选择。','原型「一灯照归人」在巷取灯、长廊交付，剑台多一次剑围。','保留命灯意象，本轮独立测试地图暂不叠送灯奖励。炉翁只管炼器，坐姿不动，影子剪线。台词「旧的留下。影子先别急着收。」交互图标直接进入炼器。\n前庭铜镜复用剪线意象。两条路线都能见到异变，不要求先对话。','送灯任务改成把无主灯送回某个随机偏室。药贩只向受伤的人开价，失影人委托寻找自己的影子。多次相遇逐句揭示因果。','跳过所有对话不影响奖励。拒绝炼器后能退出并再次交互，NPC 不挡路。','event lore forge')
+add(3,'event','奇遇与风险房',3,'房间先给你看一件想要的东西，再让你决定碰不碰。','旧版有可选引灯任务，新房间均为提案。','药圃清场可直接过门，或采莲回 2 血并唤醒守莲妖鹿。触碰前显示代价，确认后先回血再封门。鹿复用魔犼冲刺，角铃响和低头提示方向，撞刺后露出面具裂口。\n橙阵清场后接炉翁，回收或保留法宝。两路都可在照壁前庭接迟影挑战。第三匣属于清房奖励，与是否冒险无关。','危险房库按封印、古兽、魂幡和合阵做不同交互。借影炉的剪影交易先保留为奇遇，不塞进常规炼器。','满血玩家能跳过莲台。采莲只加一次血，逃课不会吞第三匣。额外风险不遮断必经路线。','glitch forge traps')
+add(4,'ui','界面与引导',1,'进房看危险，清房看战利品，站在阵前才看路线。','有血量、法器匣、暂停地图、F2 减闪、F3 储备调试和 F4 试剑等功能。','常驻显示生命、当前法宝、匣内与储备、剑围可用次数。拾取仅显示名字和一个动词提示，如「镇山砖 · 贴墙再碎一次」。长按 Q 再读细节。\n门前自动显现一次提示。阵前展示遗留物，炉边标出消耗和剩余。暂停与结算提供重开和种子。','键位重绑、手柄、字号、色觉辅助与图鉴检索，输入提示随设备切换。','1280×720 与 1920×1080 下字不截断。Q、地图、传送、炼器互斥，关闭面板不误射。','travel loadout sound')
+add(4,'sound','声音与反馈',1,'闭眼能听出是谁准备出手，睁眼能看到同一信号。','已有射击、开匣、闪避等基础音效，原型尚无完整音乐。','先做鹿铃、锁链绷紧、炉响和鹅叫。鹿铃在锁向前，炉响在确认交易后，鹅叫放在第三剑。危急时压低装饰环境声。\n同类连射限并发，回廊有短尾音，移宫殿留一拍安静。所有预警同时有动作或地纹。','基于房间状态分层配乐。单独控制环境、交互和战斗响度。保留自产或获授权音源记录。','静音能通关，开启声音后能凭预警区分冲锋与地刺，连射不掩盖鹿铃。','art combat ui')
+add(4,'save','配置与存档',0,'把新一局、清房、传阵和领奖分开记录，方便复现异常。','Godot 4.6.1。v09 目录的 prototype.json 顶层仍写 0.8.0，需结合 README、脚本与实际运行核对。已有 player、guns、chests、enemies、demo.floor、demo.links 和 pilgrimage。','拟新增 runSeed、templateId、roomState、seenWeaponIds、chosenGate、eventFlags。房间键由小秘境 ID 和房间 ID 组成。生成与奖励分流，拾取与炼器按唯一交易 ID 去重。\n首版局内状态只放内存，结束写本机测试日志，列出版本、种子、房间、掉落、耗时、伤害来源和退出原因。工作台批注独立于游戏。','中途退出续局需要版本迁移、备份与崩溃恢复。永久图鉴另存，损坏时保住键位和画面设置。','失败重开彻底清空旧状态。同版本输入种子可重现布局与掉落，重放交易不多扣。','generation qa release')
+add(4,'perf','引擎与性能',0,'先证明一个房间在交火时仍然好看且能读懂。','Windows x64、Godot 4.6.1、Vulkan Forward+。未见目标设备实测报告，未接入 DLSS。','沿用现有工程。先以一台记录 CPU、显卡和分辨率的测试机测 1080p，目标 60 fps，单帧约 16.7 ms。分别抓空场、密集弹幕和入阵三个样本，记录中位与 P95 帧时。\n静态石壁用烘焙与贴花，主角附近少量动态点光，按距离降低粒子开销。优先保障轮廓和操作。','同场景实测性能与美术上限后再评估其他渲染方案。暂不迁移引擎或承诺超分。','报告写清设备和版本。高低画质各打一遍，不得靠关掉敌弹预警换帧率。','art save qa')
+add(4,'qa','试玩与验收',4,'先看玩家怎么选，再问他怎么想。','v09 有 qa_route、qa_walk、qa_input、qa_arsenal、qa_survival 等检查入口。本页未替新方案执行游戏测试。','建议先找 5 位第一次接触的玩家，各跑两局。第一局不讲解，第二局让其自选路线。记录首匣秒数、主动换器、回头原因、阵前选择、死亡来源和是否愿意再开。\n观察目标为至少 4 人能独立完成开匣换器，至少 3 人能说出择阵依据，并有人主动利用地刺。样本只用来定位问题。\n若大家都拿炉阵，先检查回血代价。若都不回头，检查漏拿标记。若只用青锋剑，检查弹耗和新法宝第一发。','再加入固定种子挑战、长局流失和稀有法宝试用率。先保留本机记录，不默认上传。','每个问题记录版本、种子、步骤、预期、实际和视频时间点。修完同种子重跑。','combat loot travel')
+add(4,'release','打包与发行',4,'能独立打开、打完、重开和复现问题，才算可交给外部试玩。','v0.9 以 Windows 可执行文件和同名 PCK 分发，工程含 ASSETS.txt。','保留旧包。新包写明版本与操作，分离内部调试入口，附配置快照、已知问题和素材清单。逐项核对模型、贴图、字体、声音的来源与分发范围。\n在干净目录解压，分别走两阵，测试窗口切换、静音、失败重开与退出。工作台单独保存，不随试玩包分发。','通过试玩后再决定产品名、商店页、定价和正式版体量。补本地化、反馈入口、无障碍与发布回滚计划。','另一台机器不依赖开发目录即可启动。任何来源或许可待核的资源不进入外发包。','qa perf save')
+const jobs=[
+[['save','冻结 v0.9 样本并记录配置差异'],['combat','复测翻滚、回气和换器'],['perf','记录空场与混战帧时']],
+[['combat','搭一间有柱子和掩体的战斗房'],['weapons','接入鹅剑仙与镇山砖'],['loot','跑通开匣、拾取、试射和耗尽'],['art','锁定战斗镜头与敌弹明度'],['sound','接入射击、冲刺和开匣提示']],
+[['level','清房回访不刷怪、不刷奖励'],['generation','两套回廊按种子稳定生成'],['travel','两阵预览、取消、确认与落地'],['ui','地图显示未取物和封闭路线']],
+[['event','药圃采莲、唤鹿与诱敌踩刺'],['forge','炉室验证两器换一和材料不足'],['glitch','实现前庭可跳过的迟影挑战'],['combos','余音铃基础效果与两项联动'],['boss','两路汇入守印兽并完成结算']],
+[['qa','回归同种子、死亡、重开与回访'],['perf','复测最重场面并记录帧时'],['release','干净目录双路线通关与素材核对'],['qa','独立试玩，记录行为并确定取舍']]];
+const gates=['可重复启动同一原型，留下可回退基线。','只打一间也愿意重开试另一件法宝，才继续铺房。','能回头补拿，能看懂并取消传送，过阵不复制物品。','两路能各自通关，跳过全部附加风险也能到达首领。','复盘玩家实际选择，再决定加房间还是改法宝。']
+const refs=[
+['地底有人敲门','封印松动','古魔与镇压','镇魔塔兼具封禁与阵眼的作用。','places/devil-suppressing-pagoda','封门井','每取一枚井边供玉，就有一根锁链绷断。第三声敲门前归还一枚可压住魔手，贪完则需躲开三次带掌印的拍击。','压力来自自己还想多拿一次。保留下来的玉可换一次补灵。'],
+['花丛里先响了铃','古兽守宝','上古妖兽','坠魔谷的古兽守在古修遗骸旁。','creatures/ancient-flame-toad','听铃药圃','先看见莲，再看见花丛里一对不对称的鹿角。摘莲回血，守鹿才醒。鹿低头时引它冲进亮起的方格。','血少的人最想冒险。玩家也可以只拿清房匣，带着残血离开。'],
+['死者还在排队','魂幡收魂','阴罗宗','宗门相关记载里有封魂咒和寄有鬼物的幡。','sects/yin-sifting-sect','点名廊','门边空幡每收一缕残魂就多出一个人影。三息后沿影子留下的虚线发射。先毁幡最稳，等它收满再击破可多开一只残匣。','压力来自击杀顺序。幡脚发光给出反制目标，活怪与追魂不无限累积。'],
+['一个人如何合阵','多人破禁','上古禁制','太妙神禁的破法之一需要多名修士合力。','formations/wondrous-soul-restriction','双照室','地上两枚脚印相隔一段距离。站在第一枚留下剑围残像，再翻滚到第二枚，双印同亮才开偏库。','把协作要求改成和自己的残像配合。练习区免费留影，失败只熄灯，不消耗战斗次数。']]
+const artNames=['移宫殿 · 两阵择一','听铃药圃 · 守莲妖鹿','借影炉 · 剪影炼宝']
+const artNotes=['石像蒙眼，阵眼却在看你。莲与炉两种图形加上青橙配色，给出收益线索。','看地刺，也要看鹿角。用灯草标注可走边缘，给追击留出绕行空间。','炉翁双手不动，墙上的人影却在剪线。先保留这帧异样，索债剧情留到下一轮。']
+
+const catalog=[],kindList=['法宝','奇物','秘境','房间','敌人','首领','人物','异变','组合','任务'],phases=['首版','扩展','藏品','搁置'];
+function entry(kind,school,name,action,cost,unlock,pair,phase='扩展',params={}){catalog.push({id:'r'+catalog.length,kind,school,name,action,cost,unlock,pair,phase,...params})}
+const arsenal=(school,stats,lines)=>lines.trim().split('\n').forEach(line=>{
+let [name,action,cost,unlock,pair]=line.split('|'),g=baseline.guns.find(o=>o.B===name),[damage,interval,mag,reload]=stats,phase=name.startsWith('＊')?'藏品':g||['鹅剑仙','镇山砖'].includes(name)?'首版':'扩展';
+entry('法宝',school,name.replace('＊',''),action,cost,unlock,pair,phase,{damage:g?.damagePerHit??damage,interval:g?.interval??interval,mag:g?.magazine??mag,reload:g?.reload??reload,pellets:g?.countPerTrigger??1,weight:name==='青锋剑'?0:10})})
+arsenal('御剑',[13,.28,9,1],`
+青锋剑|直线点射，空匣可无限回气|稳定但没有群攻|入洞自带，不入池|用空其他法宝后保底破印
+碎星剑阵|扇出六剑，贴身全中|距离一远就漏剑|回廊常备|聚敌后贴脸齐射
+赝品万剑诀|场上只有一把剑，按住让它在目标间疯狂加班|每五次冲刺趴地喘气|用一剑连杀三妖|用定身符把路程压短
+门板飞剑|骑门板滑出一段，沿途撞散小怪|冲出时仍会中弹|撞破三扇假门|撞柱转向再开火
+添香剑|刺中一炷香，香灰掉落时唤落剑|移动目标会走出落点|护香过关|引怪绕香柱跑
+倒签剑|每发在背后停住，回气时一起飞向准星|囤剑期间火力低|背向击杀守卫|回气铃让最后一剑打出回声
+有借有还|敌人每攻击一次，插在身上的剑就多长一截|低攻频敌人收益差|等敌人三次出手再斩杀|对多段施法妖修拔剑
+一字长蛇|剑沿玩家刚才走过的路线巡游一次|需要事先走出轨迹|走完盘蛇桥|配合地刺绕圈`)
+arsenal('灵兽',[12,.32,9,1.15],`
+鹅剑仙|前两剑挂标，第三剑拐向标记，鹅叫报拍|打空则第三剑直飞|首匣候选|余音铃让附近敌人一起挂标
+千年王八|送出会反弹的龟壳，接住可加速再掷|没接住要自己去捡或回气召回|接住三次归月轮|窄廊撞墙养速
+招财蟾|舌头卷走第一枚敌弹，吐出铜钱霰弹|空舌只造成轻击|拒绝奸商三回|在扇射边缘攒弹
+不动明鸡|落地打鸣，沿面朝方向发锥形声浪|朝向锁定，挪位需再投|敲响三更鼓|用牵引把怪送进声浪
+夜猫判官|扑向影子，打到影子时本体受创|无影目标只能挠一下|击破自己的迟影|灯盏能替目标造影
+倒骑驴|驴朝准星奔跑，蹄子却朝后踢飞石|要把背后留给敌人|倒走出一间房|适合甩开追兵
+吐宝蚌|吸在石柱上，合壳蓄一枚珍珠炮|正面受击会提前吐珠|找齐两片蚌壳|用墙角卡住出射角
+＊龙王幼崽|打喷嚏把小片地面变成推浪的水道|连打三次会把自己向后推|旱井中洒水|伏雷符在水上分叉`)
+arsenal('重器',[37,.85,4,1.4],`
+镇山砖|短蓄力砸地，贴墙再崩一排碎砖|空地只有一段|首匣候选|余音铃把碎砖引向最近墙
+师父的拖鞋|甩出后专追背身逃跑的目标|正面追击会被弹开|追上偷宝小妖|惊吓效果让敌人转身
+功德木鱼|踩拍敲击发出层层圆波，第三拍震开飞弹|乱按会重置节拍|无伤敲完钟阵|用鹿铃听节拍
+祖师爷牌位|高举后落下巨掌盖住上次瞄准点|施法时移速减半|给无名牌位上香|诱导冲锋接掌
+不倒仙翁|扔出摇摆人偶，每次弹回都扫腿|大体型敌人只能受伤|打翻三只泥人|把守卫夹在两偶间
+天平秤砣|两次投掷间拉起重压线，越长越痛|跨墙会断线|商人称出假货|在桥头布线
+无底饭锅|架锅接弹，再泼出滚烫扇面|背后无防护且有容量|吃光一桌供品|借赤翎扇射充锅
+＊拆迁仙印|给墙盖印，下一击把印记砸成石浪|每面墙只触发一次|发现三间暗室|窄房获益最大`)
+arsenal('暗器',[9,.2,16,1.1],`
+穿云金梭|直线最多贯穿三体|短匣，需要排队打|回廊常备|和牵引线配合
+三叠飞针|每格三针，锁定起手方向|扫射不能改向|回廊常备|触发三次标记
+织命针|先缝两只敌人，再伤其中一只会牵连另一只|连线过长会断|救出绣娘|让重甲替小怪挨打
+暴雨梨花伞|持续旋转抛针，松手收伞沿直线泼水|转太久会甩空|雨中完成护送|用水痕引雷
+铁算盘|拨出算珠，击杀会把剩余算珠退回|精英不死就不退款|花到零灵石|优先收割杂兵
+催命请帖|贴满三封才触发一次贯穿爆发|过早击杀损失积累|击破送葬轿|多段触发缩短准备
+灯芯镖|命中后留下细小亮点，关灯时同时燃烧|须回气引爆|熄灭四盏长明灯|为夜猫提供影子
+＊绣花枕头|没命中时枕头破开撒针|正中敌人反而只会弹飞|连续三次故意脱靶|瞄脚旁石板`)
+arsenal('符箓',[20,.55,6,1.25],`
+伏雷符|钉在落点，0.55 秒后再炸|快怪会走脱|第三匣常备|配合定身
+天劫体验券|在自己一秒前的位置降雷|停留会受伤|引雷击中三只怪|把冲锋怪带进雷区
+闭嘴符|封住远程施法一拍，被打断的弹反射|对肉搏只造成伤害|截断吟唱三次|给蓄力重器留时间
+急急如律令|写到最后一笔才把途中画的线变成火|翻滚中断书写|一笔画完封阵|绕柱写闭环
+替身黄纸|纸人学一次射击，原地吸引敌人|只能存在一张|利用诱饵开机关|给门板留下逃路
+送客符|把小怪推回入场门，大怪只后退一步|遇墙提前停|击退五次冲锋|送回地刺
+万里寻踪|贴符后，接下来的直射绕过一个拐角|切换目标清空印|穿过迷廊不走错门|救活直射死角
+＊休书|斩断一条召唤联系，召物反水一拍|无召唤时改成纸刃|先杀召唤者本人|专克魂幡`)
+arsenal('回旋',[21,.46,6,1.15],`
+归月轮|去程和回程各命中一次|回程碰墙消散|第三匣常备|侧移改变回程穿线
+回音金环|弹墙两次，每反一次增加八伤|碰敌消失|第三匣常备|狭窄走廊取反射角
+捆仙袜|命中第一只脚后找第二只脚，把两怪拴住|单体只短暂停顿|使两只魔犼对撞|让拉扯触发陷阱
+红绣球|在最近的两名敌人之间往返，最后扑向持有者|收球失误丢一次节拍|赶上阴亲队伍|接到时触发铃
+斩影剪|剪出两道相交的弧，从交点向外翻折|甜点范围很窄|拒绝借影交易|切割幡线
+乾坤锅盖|沿墙巡游，遇到转角喷出蒸汽|空房间收益低|找到失锅之盖|炉室四角封锁
+风火独轮|滚动越远越大，刹停会裂成两枚小轮|近距离弱|走完最长直桥|牵引后贯穿
+＊祖传回执|记录飞出时的伤害，在回到自己时对原目标追缴|换器提前作废|收齐三张欠条|击杀前先打一轮重伤`)
+arsenal('丹药',[17,.45,8,1.3],`
+大还丹弹弓|打中敌人会长一颗丹瘤，再射碎溅射邻敌|不能给自己回血|药圃图纸|三针连点提前爆丹
+忘忧散|一片薄雾使敌人短暂朝旧位置瞄准|贴脸没有收益|雾中找到真门|为迟影留下假目标
+过期辟谷丹|落地变成有味道的饵，引来一群食腐虫|虫群追饵不听指挥|保留口粮到终点|把饵扔进刺阵
+炸炉丸|投出会跳三下的炉渣，命中会少跳一次|首跳伤害最低|第一次炸炉|利用墙面回弹
+开窍丹|强迫敌人露出弱点一瞬，打中则传给邻敌|没有连续命中就结束|命中三个弱点|和金梭穿线
+相思豆|同色两颗触地后相向冲撞|奇数颗孤立|替药贩送信|跨越两条路线对夹
+脱胎粉|把一只弱怪变成会滚的石蛋|首领只掉一枚小蛋|放走一只幼兽|砖击蛋变霰弹
+＊祖传秘方|把上次拾到的药效反转成对敌效果|无样本时只泼开水|试遍三种丹毒|回血转成短暂抽血`)
+arsenal('阵盘',[24,.7,5,1.4],`
+搬山棋|两枚棋之间隆起挡弹石脊|会挡自己的直射|解开棋局|配合砖碰墙
+乱点鸳鸯谱|把两只小怪对调，交叉处炸开|首领位置不变|打乱婚阵|移入地刺
+一寸光阴|放一只日晷，圈内飞弹慢行，晷碎一起射出|离圈仍要处理积弹|原地躲过一轮|剑围集中消弹
+借东风|画一道风口，把经过的弹道偏折半圈|敌我同时生效|点亮风车|操控回旋器
+金蝉壳|落点与上一个壳互通，射入的弹从另一头出来|同时仅一对|走过两次错门|隔墙伏击
+掌中井|造一眼浅井，向内吸引敌人后喷出|自身靠近也会被拖|归还井玉|中心埋雷
+倒扣山河图|短时把墙边投影为可走的桥，收图震飞敌人|玩家落空会送回起点|踏过碎桥|争取蓄力空间
+＊师门点卯册|每名敌人按出场顺序领一道雷|需把整间房看一遍|清点名廊不破幡|最后一名多领一记`)
+arsenal('声律',[15,.36,8,1],`
+唢呐送行|越接近残血目标，声锥越宽|开场窄难命中|送走阴亲|扫尾连续收割
+破锣|拍开正面普通弹，反射为短波|侧面会漏弹|修复古钟|逼近扇射妖
+鱼骨笛|每次变向留一个音符，松手逐个引爆|站桩只响一次|穿过蛇形水道|小范围急转
+无弦琴|在两个掩体之间拉弦，玩家穿过才发声|需布置|触碰无形机关|穿弦翻滚
+嚎丧盆|收集附近倒下的敌人的最后一声，回气时定向喊出|单挑只发小声波|旁观幡收魂|先清小怪蓄满
+回音壁|声浪命墙后沿墙横扫，拐一次弯|开放场弱|绕柱避开声波|守门口
+大梦钟|蓄满后令小怪打盹，再受击时爆开|持续攻击会提前吵醒|三次避开巡夜|首击用重器
+＊师父的训话|连续念叨同一目标让其烦躁倒退，撞墙昏厥|换目标从头念起|听完所有唠叨|配合石脊`)
+arsenal('禁物',[31,.62,4,1.55],`
+半截生死簿|写下第一目标，五秒内击杀则划掉附近一名小怪|超时落一条追魂线|救下判官|先点残血
+照妖镜|照出目标下一步虚像，射中虚像截断动作|瞄错时只打本体小伤|识破假商人|克制突进
+借命灯|把一格血暂押成九团鬼火，全部命中退还|低血改用普通火星|送灯不灭|聚怪提高回收率
+斩因果|斩断一条敌弹轨迹，在原射手脚下重现|空挥只有剑气|清掉幡丝|拦截远射
+走马灯|依次复演上三次普通攻击方向|保存旧角度不追踪|走完回环路|绕目标一圈后齐放
+＊天机传音筒|投出等待接听的符，敌人接近时发出刺耳长鸣|机关会被误触|误接三次传音|搭诱饵引爆
+＊洞天印书机|扫描上一枚普通弹，逐张吐出复印件|卡纸需回气，禁复制自身|交齐残页|抄敌方扇面
+＊掌心留影匣|框住敌人拍下一张相，洗出照片时同框敌人共享一次伤害|拍照必须短暂停步|集齐五幅怪相|聚怪拍全家福`)
+function rows(kind,text){for(const line of text.trim().split('\n')){let [school,name,action,cost,unlock,pair]=line.split('|');entry(kind,school,name.replace('★',''),action,cost,unlock,pair,name.startsWith('★')?'首版':'扩展')}}
+rows('奇物',`
+回气|★余音铃|装填完成后下一击多一道小回响|额外命中不再触发|前庭打破影核|鹅群标与砖二崩
+位移|穿堂风|翻滚末尾留下风口，下一发拐弯|只保留最新风口|风桥宝匣|归月轮
+地形|碎瓦当|碎墙后留半堵矮墙供弹射|每房两次|撞裂古墙|镇山砖
+交易|半张当票|炼器时保留一件空壳|空壳不能再次入炉|赎回抵押物|保留特效而非灵力
+灵兽|掉毛的蒲团|灵兽静止一拍后飞扑最近的标记|蓄积时不能攻击|帮鹅搭窝|鹅剑仙
+风险|替死签|濒死时毁掉储备最多的法宝恢复一血|无可毁法宝则失效，每局一次|签摊稀有|重估炼器材料
+弹道|逆水珠|弹体穿水后反向折回一次|不影响敌弹|听铃药圃|金梭双穿
+控制|纸扎月亮|所有敌人向同侧投影|被破坏则失效至清场|影商|夜猫判官
+机关|旧阵钥|主动踩一次未发地刺可延长灯纹|同块仅一次|试阵通过|引犼撞刺
+消耗|穷神钱|最后一格灵力的普通弹体放大|补灵后失效|空钱袋见商人|小匣高频
+换器|双鱼扣|换器后第一次命中继承上一件的标记|不复制伤害|双照偏室|鹅与砖
+炼器|青烟袋|收集爆炸余烟，把下一次回气变成烟幕|本房只存一次|炉翁回礼|诱敌重定位`)
+rows('秘境',`
+一重|★归灯外府|学躲弹再拿怪器，双柱回廊接移宫殿|地图只显示已探区域|命灯登记|出口教两阵择一
+二重青|★听铃药圃|水道反射与古兽守莲，草巢成为临时掩体|满血仍能绕行|青阵|药材或保命奇物
+二重橙|★百炼沉坊|炉渣落点和可推铁模创造临时墙|放弃回收则补灵|橙阵|一炉改流派
+三重|缄名书狱|灵幡登记击杀顺序，书架沿轨移动|连杀过快会提前还魂|两路过守印兽汇合|破幡或借魂
+四重|倒悬雷泽|倒影预告下一块落雷地，坡道轮换|不要站在倒影中|击败掌簿使|试雷券的产地
+五重|不归天枢|回放本局曾触犯的两条禁令|只回放已教学的机关|破雷劫|结算时选归还或带走器谱
+暗层|无主灯市|每盏灯标价一件被别局遗弃的法宝|买回需交出当前最常用的一件|带空灯过影市|可跳过守市人`)
+rows('房间',`
+教学|★留灯渡|半月浅滩先单钉后犼，岸灯指向开匣|开匣处不刷怪|入局|首匣立刻试射
+战斗|★回廊|L 角或双柱轮换，斜角出现横射|不给盲区远射|出渡口|二匣与回头路线
+枢纽|★移宫殿|青莲与金炉投影展示代价|确认才断开旧图|清回廊|两阵择一
+风险|★听铃药圃|取莲恢复两血唤鹿，四角地刺可用|拒绝不损失三匣|青阵|引鹿踩刺
+交易|★铸室|清场后由静坐炉翁回收两器|不吞保底武器|橙阵|先取第三匣
+奇遇|★照壁前庭|迟影铜镜，碎影得铃|挑战前可离开|支路汇合|首领前最后整备
+决战|★封门台|两柱可破一不可破，地刺在半血后重排|保留一处撞停点|确认过门|器谱拓印
+机关|双照室|剑围回响留在旧地，滚到第二块压板|失败免费重试|回廊暗角|开双鱼扣匣
+风险|封门井|每取一枚供玉断一根锁链|第三枚召魔掌，归还能撤回|书狱井栏|玉换弹
+战斗|点名廊|折角魂幡收尸，三拍后按顺序吐出鬼弹|先破幡减压|书狱南门|满幡破除多一匣
+交易|无人当铺|影子替玩家出价，可剪断红绳中止|抵押血上限直到赎回|暗层入口|半张当票
+谜题|孤灯戏台|幕上影子提前演示飞刀路径|真刀晚一拍|药圃侧室|踩鼓可停戏
+战斗|骨桥|两条短桥交替沉水，入水时飞弹减速|岸边永留通路|过雷泽前|水下暗门
+奇遇|假出口|门框里的倒影多了一个人|带走假钥会在下房增援|影子指错路|拆门得锁芯
+隐室|倒悬藏剑阁|拾起一把剑，其他剑从天花板落下|按剑影避让|击碎天花板铜镜|定向选御剑
+试炼|无声禅房|每次射击唤醒一尊泥像，穿越不杀也可过|泥像最多同时三尊|钟楼偏殿|走静路得大梦钟`)
+rows('敌人',`
+魔道|★摄魂钉修士|定身瞄准 0.6 秒后单射|贴掩体切线，发射后追击|教学房|配一只犼制造角度
+魔物|★裂甲魔犼|脚刨地后沿亮线突进五米|撞柱硬直|渡口次波|刺阵反制
+妖修|★赤翎妖修|横移后沿三瓣风纹扇射|近身穿过扇根|回廊|与直射错开
+古兽|★守莲妖鹿|低头铃响锁向，水花标明直冲|地刺使面具碎裂|采莲|只教一种冲刺反制
+魔道|掌幡使|收走第一个死者，吟唱后复射|破幡停止|点名廊|亡魂和活怪共享射击上限
+妖修|披皮药师|假装为敌人治疗，瓶破留下毒池|圆瓶举高时点射中断|药圃|水洗毒池
+魔物|灯笼舌|吊顶垂线，瞄准后兜走地面掉落|先剪线，清场全归还|灯市|引向假宝
+古兽|听雷鲶|沿水纹跳跃，落水发环波|地面阴影逐渐缩小|雷泽|岸上可躲
+魔道|抄书吏|学玩家上一发的基础弹型|射击前举白纸报方向|书狱|借慢弹骗招
+妖修|走梁狐|隐身绕柱，脚印始终发光|跨过撒灰处现身|炉室|灰袋照明
+魔物|三面瓦婆|正脸反弹一次，另两脸哭泣|绕背打碎瓷面|倒悬阁|引导砖碎
+古兽|驮山龟|背上平台载一名远射修士|射断鞍绳，龟自行离开|铸坊|击落骑手反制冲锋`)
+rows('首领',`
+守门|★衔印犼|半血前撞柱落印发缺口环，之后预埋地刺再冲锋|留最后一根不倒柱，诱撞硬直|封门台|破印得器谱
+魔道|掌簿使|翻页重播上一波击杀次序，二阶段划掉安全区|射断书脊可少一轮|书狱|印书机残页
+古兽|负天鳐|影子从地板下游过，跃起掀两岸水浪，半血换岸|在背鳍缺口过浪|雷泽|渡水择宝
+器灵|守藏童子|把本局最常用法宝登记成敌招，末阶段拆开地图|打落笔让它忘记一招|天枢|选择带走或归还
+古魔|井底借面人|夺用场上面具，每张脸替换一种攻击|先打面具，连断两根锁链才暴露本体|三度贪取供玉|可改写井规
+隐藏|失主|带着上局被炼掉的法宝来讨债|一件一件归还可以免战|无主灯市|赎回一次失败配方`)
+rows('人物',`
+炼器|★炉翁|从不动手，影子却会剪线|先确认交易再扣材料|铸室相遇|三遇后发现影子才是师父
+商贩|卖命郎|只收寿数，借走一格血上限|过两间房归还|灯市|提前赎回失去折扣
+药修|倒背药师|药名全倒着念，药瓶颜色不会骗人|先闻后买|带回莲子|救鹿解另一张药方
+剑修|万剑真人|一把剑有一万份借条|借来的剑过阵收回|藏剑阁|还剑解锁赝品
+散修|背灯童子|每次相遇身后多一盏灯|只能替一人送还|寻到空灯|揭示上一局死因
+妖修|鹅掌门|只收不会御剑的弟子|用鹅击败剑修才肯交谈|药圃隐室|赠一根尾羽`)
+rows('异变',`
+回放|★迟影|旧位置延迟 1.2 秒射出敌弹|停火即可观察，打影核三次终止|照壁铜镜|余音铃
+空间|折门|飞弹越过刻纹门会从对侧吐出|同色对门预览落点，最多一次|两门同亮|绕后击盾
+时间|停更|每五拍冻结一次敌我弹体，再按顺序解冻|解冻前闪轮廓，保留走位|漏刻逆流|囤弹清屏
+法则|禁名|第二次连续使用同一法宝会召来罚钉|切器或打碎告示|书狱刻名|提早换器有奖
+地形|倒潮|红水退去时带走地上所有弹|白线预告方向，人物只被推短距|水面升入屋顶|引怪入浪
+叙事|多一人|下一间的镜子比队伍多一位|先点灯可把它变伙伴|镜中人招手|暗层钥匙
+战利品|活匣|宝箱逃向尚未开启的偏门|追不到仍在出口归还原奖励|宝匣伸脚|追上多开秘室
+感知|假月|假影先攻击，真身慢半拍|真身脚下有金边，不靠颜色单判|双月同照|反击得照妖镜`)
+rows('组合',`
+奇物|★一呼百应|鹅剑仙回气后首击群体挂标|不增加每发追踪数量|余音铃＋鹅剑仙|第三剑择近追踪
+奇物|★隔墙有耳|镇山砖回气后再向墙崩一排|无墙不触发|余音铃＋镇山砖|不可连锁
+地形|当场砌墙|先落棋成墙，切砖砸墙崩片|墙体只承受一次砸击|搬山棋＋镇山砖|墙体标签
+属性|天雷炖鱼|用水路引一次雷扩散到邻接湿目标|每目标只结算一次|龙王幼崽＋伏雷符|湿润标签
+投影|月下捉贼|造影后让猫扑向原本无影的妖|纸月破后终止|纸扎月亮＋夜猫判官|有影标签
+连携|鹅毛家书|拖鞋追逐上一件留下的标记|标记消费一次|双鱼扣＋鹅剑仙＋师父的拖鞋|跨武器接力
+物理|一锅端|先拉怪再把锅里的弹全泼回去|吸力对首领削弱|掌中井＋无底饭锅|聚拢
+机关|快递到家|推正在冲锋的敌人入阵|只调落点不改伤害|送客符＋地刺|关卡联动
+时序|借时还债|日晷冻住扇弹，剑围到点清掉|不返还剑围次数|一寸光阴＋剑围|防御转进攻
+风险|黑白两道|灯影替身吸引雷劫|纸破雷仍落地|替身黄纸＋天劫体验券|诱饵位置
+弹道|隔山打牛|先布双门，再从墙后把金梭送进去|只允许一次出门|金蝉壳＋穿云金梭|跨角射击
+声音|请君入梦|摇铃聚怪，睡眠后用单发重击唤醒|持续伤害会破坏蓄势|大梦钟＋祖师爷牌位|首击收益`)
+rows('任务',`
+护送|一灯照归人|带灯走完分岔，在归处点亮|接任务占用一个地图提示位，死亡归还|拾起路灯|额外一次剑围
+解谜|是谁在炼器|观察三次炉影，第三次选择剪哪根绳|错误只失去本次线索|遇见炉翁|借影交易
+救援|莲下无鹿|不伤鹿引它撞掉面具|杀鹿仍得莲，失去额外药方|药师传闻|药方入池
+挑战|一个人的合阵|用残像压住两块印|无次数限制|双照室|双鱼扣
+悬赏|坏账|找回被偷的当票，交给失主或留作抵押|两种奖励互斥|灯市|解锁回执
+隐藏|掌门亲授|让鹅的第三剑绕过柱子击中剑修|每局记录一次|首见鹅掌门|尾羽入图鉴`)
+artNames.push('点名廊 · 魂幡与井');artNotes.push('高位战斗视角。异形边缘和井底巨面负责纵深，两列弹幕之间留出斜向通道。红幡应比敌弹暗两档，先验证高速移动时的辨识。')
+artNotes[0]='玉石水膜映出两座阵，镇魔锁链下的手指暴露了封印。静止时看尺度，走动时看两种投影能否区分。'
+artNotes[1]='水花标记鹿蹄起手，兽角上的铃给出时序。镜头还要再拉高一档进行操作测试，反射不得产生第二排假弹。'
+artNotes[2]='魂幡人脸、炉火和剪影构成三层叙事。影戏用独立投影控制，即便关掉光追，剪线这条线索也必须完整。'
+
+const longPlan={
+vision:['单局结构','完整局按 28–40 分钟试排。外府学会第一件法宝，第二重选药或炉，第三重让击杀顺序有意义，第四重考移动，第五重把本局使用最多的法宝交给守藏童子。每重结束留一次无战斗整备。','产品卖点放在可讲述的因果上。玩家能说出「我为回血惊醒鹿，借它撞开了藏剑墙」，就比多捡一把高伤剑更值得保留。把最离谱的一幕写入结算牌。'],
+lore:['三条旧令','藏令把遗物收入匣中，试令按入侵者的打法摆设难题，封令把古魔压在地板下面。三令争夺同一件东西时发生异变。第一次开匣只见一只刻着自己名字的空格。','三次通关逐层揭示名字的来历。第一次器灵叫你失主，第二次井底伸出的手也系着你的命灯，第三次可选择留下器谱换一名被收录的散修。结局改变灯市陈设，不锁战斗能力。'],
+art:['把细节留给该看的地方','近处看旧铜氧化、釉裂、湿衣下摆，中景看一次出招，远景看洞天尺度。把镜头放回正常战斗距离再删细节。若缩成四分之一还分不清陷阱与掉落，先改明度。','按三个距离交付资产。首领和法宝近看有独特材质，掩体远看形状完整，远景只做剪影和雾层。每个新房间只争取一个无法被其他房间替代的奇观。'],
+combat:['从按键到落点','移动、瞄准、武器、受击各自记录时间。先测试 70 毫秒翻滚缓冲，松开射击不补发。翻滚可打断回气，已完成装填的格数不回滚。出滚前可预选武器，结束首帧按新方向瞄准。','轻针靠音色和命中火点，重砖靠抬手、投影和局部顿挫。普通命中不冻结全局。试验重击仅目标停 45 毫秒，敌弹预警和玩家输入照常；多发命中合并成一次反馈。'],
+loadout:['换器为何值得','一组实验用保底剑加三格，另一组给两件随身法宝并把空手变成指诀。两组用同一批种子，记录捡起后十秒内开火率、换错次数、丢弃时的犹豫。','回气只补当前匣，补灵只补储备。空法宝显示灰色边框和炉印，保留用途。首次耗尽允许一键选下一件，之后由玩家选自动或手动。'],
+weapons:['十种出手方式','御剑改准星，灵兽改目标，重器改落点，暗器改命中顺序，符箓改敌招。回旋器改返程，丹药改状态，阵盘改地形，声律改节拍，禁物改代价。相邻两件若只差攻速就合并。','每件先做不依赖组合的基础招，再接一种房间互动。把施放、生成、碰撞、命中、回气、退场拆开记录，反弹和衍生弹保留来源。稀有只代表出现条件特别。'],
+loot:['让运气能改变计划','完整局每重一只清场匣、一只风险匣。首匣给改变操作的法宝，后续先排掉本局已见，再按候选权重抽取。连续两匣同门类，下一匣有替代项就排除它。空池先放宽门类，再改补给。','开匣即锁结果，拒绝才换成资源。新图纸在接下来的三局提高首次出现机会，出现后恢复普通权重。不要让一局未解锁法宝抢占已合格位置。'],
+combos:['让物理规则先成立','组合分两层。通用规则读墙、水、影、推力和落点。专属笑点再读取具体名字。砖优先碰所有墙，含搬山棋造的墙。鹅的叫声只有余音铃能变成群标。','处理次序为原始命中、状态、场景、奇物、清理。单次行动给每个目标一份已触发清单，子弹最多衍生一层。镜面只复制基础动作，组合印记不可递归。'],
+forge:['打空也有身价','常炉两件换一件，精炉投两件同类偏向同类，鬼炉允许以影代一件。每层最多遇见一座，材料数量不足的房间附回收或免费试火。出结果前显示是否消耗唯一已成型组合。','第一次炼器给出三个候选轮廓，最后只得一件。测试纯随机和保留一个指定属性两组。记录炉前退出、成品试用、尝试读档和后悔原因。'],
+economy:['一重的购买力','试算三战各给六石。补灵八、回血十二、未知法宝二十二、熔一件得五。十八石保底可买两次补灵或一次治疗，牺牲一件才刚好跨过买器门槛。','局末灵石清空。商店在末战前出现，入口可见价格；药价不随残血上涨。记录首笔消费和余款，若总有人攒满不花，先让下一间威胁可见。'],
+unlock:['第一次、第三次、第十次','第一局直接拿到荒唐法宝，第三局解开一个看得懂的行为图纸，第十局开始主动追秘境条件。正式进程按起始、同行传闻、试炼、暗号四类来源记录。','成功挑战解锁候选资格。失败保留已见线索，通关再保留一张可展示拓印。图鉴告诉玩家最后差哪个动作，不展示隐藏彩蛋全名。'],
+level:['房间是一段动词','战斗房只设一个主问题，通路至少有两种走法。短巷专供折射，环井专供推挤，长廊专供贯穿。大房准许镜头外藏宝，不允许镜头外无预警射击。','每套主题先做一件地面、三段墙、两个门框、三种掩体和一个地标。未清房处于休眠，回访保留机关结果；回走超过两间时允许已清节点缩短路程。'],
+generation:['先画通路，再填遭遇','每重用入口、两场战斗、交叉口、整备、出口六个主节点，另挂一至三个可选节点。先连接主路再加单个环。先决定奖励，再给与奖励相称的挑战。','批跑千个种子检查连通、奖励可达、钥匙早于锁、商人处有钱可花、炼器前有两次拾取。违规记录最小种子，回退同主题保底图。'],
+travel:['过门前够做决定','铜镜只给主题、收益、一个风险图标与落脚样貌。长按可读具体交换条件。确认页列出未取物，回访地图只用实线，传送只用断线。','连续两重路标不得重复同一对收益。第一重教药炉，后续可以选「先知首领招式」或「多携一件战利品」。不同阵间的价值来自当前处境。'],
+traps:['同一机关的三次见面','先隔栏看石像踩刺。随后空场让鹿冲过同款地纹。最后首领用扇弹压玩家走向刺格。每次只增一种变量。','机关按预热、锁定、伤害、收束、冷却处理。进门后第一段空间无触发器。危险地面不能与宝匣确认、交谈或传送落脚重合。'],
+glitch:['旧令冲突的契约','藏令与试令争宝生出活匣，试令与封令争影生出迟影。屏幕边缘、音效和入口题纹预告异常；接纳前显示报酬与退出条件。','一间只改一条规则。第一重可拒绝，后期提供两种异常择一的高额路线。追踪看到、读懂、接受、完成、愿否再遇，区分害怕和没看懂。'],
+enemy:['编队有预算','先用钉修一分、赤翎两分、冲锋两分、召唤三分。渡口二分，回廊四分，书狱六分。每次最多一名冲锋锁向，加一条远程弹线。剩余怪可追击或换位。','精英只继承一种场景能力，例如借影再射。远处先给方向提示，拉回画面再发射。首轮先测两种挤压是否仍留有步行通道。'],
+boss:['考前面已经学过的规则','每战分亮招、叠招、反制三轮。守印兽让冲锋撞柱，掌簿使把击杀顺序变成弹序，负天鳐考水纹，童子考玩家自己的法宝。每场至多一条全新例外。','转换阶段只换一组招式。按破绽是否被利用、首次死亡原因、保底剑通关时间和不同武器通关差距调节。首领不能免疫整类法宝，控制改成削韧。'],
+npc:['跨局相遇','NPC 记一件玩家做过的事。炉翁第一次帮忙，第二次影子比他先报价，第三次可以剪开契约。每次最多两句，交易在第一句就可用。','关系只开新规则或偏室。未接任务不绑架出路。任务道具不占武器格，线索写在地图角落，重逢补一句上次结果。'],
+event:['允许玩家反悔','靠近先给利益，观察能发现代价，确认才触发。采莲先回血再唤鹿，魂幡留到最后再破奖励偏匣。盲选事件损失只影响本房。','每局最多一次强代价交易。高风险房与恢复房之间放过渡，不连续两次要求掉血。拒绝交易仍有短反馈，鼓励下一局换选法。'],
+ui:['四种阅读距离','交火只看角色脚下、弹缝和角落匣数，清房看掉落，阵前看去路，结算看因果。新法宝先用八到十二字动词提示，再通过试招补全。','地图与选器不抢焦点。手柄给独立死区和瞄准减速开关。边缘提示区分入场敌人与已锁定攻击，危险形状和颜色双编码。'],
+sound:['谁有资格被听见','声音按致命预警、命中、交互、环境排序。鹿铃在锁向前，呜鸣在假影出现前。相同攻击短时间重复时，只保留最近两处声源。','只用静音、只听音效、两者齐开各跑一次。无声仍能读懂禁制，开启音效后能预判一拍。减闪与减震可独立调节。'],
+save:['同种子可以复盘','分离布局、战斗、掉落、事件四条随机序列，保存版本、房间状态、已消费交易号和抽取位置。升级旧档前先拷贝原件，异常时回到入房存档。','图鉴和设置与单局快照分开。结算只允许发放一次。重启、交易确认瞬间退出、过阵加载失败都要重测。'],
+perf:['先保证输入再选光照','以 60 帧真实渲染为起线。优先缩低反射范围、粒子填充和远景阴影。角色、弹体、地刺提示和准星不参与降级。','稳定性要同时交帧时间分布、首次卡顿与输入延迟。画面相近时选帧时间抖动更小的一档，插帧单列展示。'],
+qa:['每轮只改一个变量','先记录原始种子，第二次只替换一项。看首匣后十秒是否主动出手，过阵时能否复述代价，死亡时能否指出来源。没有看到选项与主动拒绝分别统计。','五人观察用于发现误解，不能推断市场。每两轮留一份稳定包做回归。若新手和熟手反馈相反，按学习成本和重复深度拆开判断。'],
+release:['按可玩程度拆交付','内部房间样片验证武器与镜头，封闭试玩验证一局，公开试玩只放已完成的首重。保留彩蛋线索，避免剧透图鉴。商店素材用实机，概念图明确标注。','预算按可复用模块估算。每新增一套敌人先列骨架、前摇、材质、音效与测试工时。先把最难打磨的样例做完，再外推总工时与外包缺口。']}
+for(let k in longPlan)longPlan[k]=longPlan[k].join('\n').replaceAll('；','。')
+const choices=[
+['首匣','怎样让新玩家立刻记住这款游戏？','先给一个会惹事的法宝，第二匣补稳定输出。','怪器保底','全池等权','开局二选一','首匣后十秒试射率、第二局想不想换。'],
+['携带','空弹后要不要留着保底剑？','保底剑不占战利品格，保证任何局都能继续。','剑＋三器','指诀＋两器','四格自由换','换错率、空弹后停顿、丢弃耗时。'],
+['回收','炉子应该有多少确定性？','先让玩家看到牺牲什么，再保留开炉的意外。','两换一随机','选流派再抽','借影抵材料','入炉率、成品试用率、是否后悔。'],
+['异常','最诡异的房间应当何时来？','第一次让玩家亲手按下铜镜，先建立公平感。','主动触碰','先预告再强制','只在暗层','接受、看懂、再遇意愿分别记录。'],
+['题材','荒诞的边界在哪里？','让角色一本正经地使用荒唐物件。现代彩蛋极少。','仙器为主＋隐藏梗','全古风怪器','现代混搭','玩家能否讲出机制笑点，是否破坏气氛。'],
+['节奏','整局的目标长度','实体回廊保留探索，清房后允许快返。','28–40 分钟','15–20 分钟','45–60 分钟','无战斗路程占比、第一局放弃节点。'],
+['镜头','多远才读得懂弹道？','用点名廊距离测试交战，炉边才推近。','战斗高位固定','随敌群推拉','全程近景','画外受击率、准星位移、眩晕反馈。'],
+['渲染','什么时候决定技术主线？','只移植一间压测房，同机位比过再定。','UE5 样板优先','Godot 持续打磨','双样板并测','关插帧的帧时间、输入延迟、单位房间工时。']]
+
+const initial={records:{},decisions:{},plans:{},phases:{},runs:[],notes:{},tasks:[],lab:{hp:6,roll:340,ifr:220,buffer:70,cd:780,seed:24,stage:'首版',quality:'均衡'}};
+function checkedStudio(raw){
+let o=structuredClone(initial);if(!raw||typeof raw!=='object')return o;
+for(let [id,v] of Object.entries(raw.records||{})){if(!/^(r|u)\d+$/.test(id)||!v||!kindList.includes(v.kind)||!phases.includes(v.phase)||!['name','school','action','cost','unlock','pair'].every(k=>typeof v[k]==='string'))throw Error('条目无效');
+let z={id};for(let k of ['kind','phase','name','school','action','cost','unlock','pair'])z[k]=v[k];
+if(v.kind==='法宝')for(let k of ['damage','mag','interval','reload','weight','pellets']){if(typeof v[k]!=='number'||!isFinite(v[k])||v[k]<0||v[k]>9999||v[k]===0&&k!=='weight')throw Error('数值无效');z[k]=v[k]}o.records[id]=z}
+for(let [k,v] of Object.entries(raw.decisions||{}))if(choices[Number(k)]&&[0,1,2].includes(v))o.decisions[k]=v;
+for(let t of topics){if(typeof raw.plans?.[t.id]==='string')o.plans[t.id]=raw.plans[t.id];if(phases.includes(raw.phases?.[t.id]))o.phases[t.id]=raw.phases[t.id]}
+for(let [k,v] of Object.entries(raw.notes||{}))if(/^(d\d+|render|demo|line|play)$/.test(k)&&typeof v==='string')o.notes[k]=v
+if(Array.isArray(raw.tasks))o.tasks=raw.tasks.filter(t=>typeof t?.text==='string'&&typeof t.done==='boolean'&&stages[t.stage]&&Number.isInteger(t.stage)).map(({text,done,stage})=>({text,done,stage}))
+if(Array.isArray(raw.runs))o.runs=raw.runs.filter(s=>typeof s==='string')
+for(let k of Object.keys(o.lab)){let v=raw.lab?.[k];if(k==='stage'?['首版','完整'].includes(v):k==='quality'?['响应','均衡','极致'].includes(v):Number.isInteger(v)&&v>=0&&v<=999999)o.lab[k]=v}return o}
+function S(){return state.studio??=structuredClone(initial)}
+const entries=()=>catalog.map(r=>S().records[r.id]||r).concat(Object.values(S().records).filter(r=>r.id[0]==='u')),byId=id=>entries().find(r=>r.id===id),planOf=t=>S().plans[t.id]??longPlan[t.id],phaseOf=t=>S().phases[t.id]??(t.step<0?'扩展':'首版');
+let kind='法宝',family='所有门类',scope='全部',query='',chosen='r8',editRec=null;
+const sfield=(id,opts,val)=>'<select aria-label="'+esc(id)+'" id="'+id+'">'+opts.map(x=>'<option '+(val===x?'selected':'')+'>'+esc(x)+'</option>').join('')+'</select>', memo=(id,h)=>'<textarea data-memo="'+id+'" placeholder="'+h+'" aria-label="'+h+'">'+esc(S().notes[id])+'</textarea>',tip=x=>'<div class="hint">'+x+'</div>',box=x=>'<section class="panel space stack">'+x+'</section>';
+function shelves(){let all=entries(),items=all.filter(v=>v.kind===kind);
+return head('万象图志　/　'+all.length+' 条设计','内容工坊','先挑一件看它如何改变打法，再决定放进哪一版。初值用于试算，只有原型配置快照代表旧版参数。')+'<div class="kinds">'+kindList.map((s,i)=>btn('kind'+i,s+'　'+all.filter(r=>r.kind===s).length,kind===s?'selected':'')).join('')+'</div><div class="filters"><input type="text" id="lookup" placeholder="搜机制、名字或解锁条件" value="'+esc(query)+'">'+sfield('family',['所有门类',...new Set(items.map(r=>r.school))],family)+sfield('scope',['全部',...phases,'我改过的'],scope)+btn('addRec','＋ 新建'+kind,'primary')+'</div><div class="spread"><section class="panel"><div id="matches"></div><div id="shelfList"></div></section><section id="record" class="panel"></section></div>'}
+function shelfDraw(){let items=entries().filter(r=>r.kind===kind&&(family==='所有门类'||r.school===family)&&(scope==='全部'||scope===r.phase||(scope==='我改过的'&&S().records[r.id]))&&[r.name,r.school,r.action,r.cost,r.unlock,r.pair].join(' ').includes(query.trim()));if(!items.some(r=>r.id===chosen))chosen=items[0]?.id;
+$('#matches').innerHTML='<small>'+items.length+' 项　/　'+items.filter(r=>r.phase==='首版').length+' 项纳入首版</small>';$('#shelfList').innerHTML=items.map(r=>btn('pick'+r.id,'<span>'+esc(r.name)+'</span><small>'+esc(r.school)+'　'+r.phase+'</small>',r.id===chosen?'sel':'')).join('')||'<p>没有匹配项</p>';let r=byId(chosen);if(!r){$('#record').innerHTML=btn('clearLookup','清除筛选');return}
+$('#record').innerHTML='<div class="stack">'+bar(tag(esc(r.school),true),'<span class="mut">'+kind+'　/　'+(S().records[r.id]?'已修改':'原提案')+'</span>')+bar('<h1>'+esc(r.name)+'</h1>',btn('writeRec','编辑'+kind))+'<div class="actions">'+phases.map((s,i)=>btn('assign'+i,s,s===r.phase?'primary':'tool')).join('')+'</div>'+['action','cost','unlock','pair'].map((k,i)=>'<div class="spec"><small>'+(kind==='法宝'?['如何出手','限制与代价','获得线索','组合与场景']:['发生什么','限制与反制','出现条件','后续关联'])[i]+'</small>'+para(r[k])+'</div>').join('')+(kind==='法宝'?metrics(r):'')+bar(btn('cloneRec','复制为新条目'),S().records[r.id]?btn('discardRec',r.id[0]==='u'?'删除此条':'恢复原提案'):'')+'</div>'}
+const numeric={damage:'单次伤害',pellets:'单发数量',interval:'间隔 / 秒',mag:'匣量',reload:'回气 / 秒',weight:'抽取权重'};
+function metrics(r){return '<div class="numbers">'+Object.entries(numeric).map(([k,n])=>'<div><small>'+n+'</small><b>'+r[k]+'</b></div>').join('')+'</div>'+tip('理论直击约 <em>'+dps(r)+'</em> / 秒　·　含回气<br>按匣量 × 数量 × 单伤 ÷（匣量 × 间隔 ＋ 回气）估算。未计命中率、蓄力、追加攻击或控制。')}
+const dps=r=>(r.mag*r.pellets*r.damage/(r.mag*r.interval+r.reload)).toFixed(1)
+function recordEdit(r){editRec=r;let w=kind==='法宝';popup('编辑'+kind,'<form id="recordForm" class="stack"><div class="two"><label>名称<input required maxlength="45" name="name" type="text" value="'+esc(r.name)+'"></label><label>门类<input required maxlength="30" name="school" type="text" value="'+esc(r.school)+'"></label></div>'+sfield('rphase',phases,r.phase)+(w?'<div class="numbers">'+Object.entries(numeric).map(([k,n])=>'<label>'+n+'<input type="number" required name="'+k+'" min="'+(k==='weight'?0:k==='interval'||k==='reload'?.01:1)+'" max="9999" step="'+(['interval','reload'].includes(k)?.01:1)+'" value="'+r[k]+'"></label>').join('')+'</div>':'')+['action','cost','unlock','pair'].map((k,i)=>'<label>'+['机制与表现','限制或反制','解锁或出现条件','互动与组合'][i]+'<textarea name="'+k+'" '+(i===0?'required':'')+'>'+esc(r[k])+'</textarea></label>').join('')+'<p id="err" class="gold"></p><button class="primary">保存条目</button></form>')}
+document.addEventListener('submit',e=>{if(e.target.id!=='recordForm')return;e.preventDefault();let r={...editRec,...Object.fromEntries(new FormData(e.target)),phase:$('#rphase').value};r.name=r.name.trim();if(!r.name||!r.school.trim()||!r.action.trim()||entries().some(v=>v.kind===r.kind&&v.id!==r.id&&v.name===r.name)){$('#err').textContent='请填写完整，名称在本分类中须唯一。';return}if(kind==='法宝')for(let k in numeric)r[k]=Number(r[k]);S().records[r.id]=r;chosen=r.id;clearLookup();save();render(false);notify('已更新本机方案')})
+function clearLookup(){query='';family='所有门类';scope='全部'}
+function decisionPage(){return head('八项关键选择　/　可随时改选','主策决策室','第一项为制作建议。选择与理由会写入导出稿，首匣选法同时作用于掉落推演。其他决策用于比较候选方案，不会自动改写设计正文。')+'<div class="two">'+choices.map(([title,p,why,...v],i)=>'<section class="panel stack"><span class="kicker">'+num(i)+'　'+title+'</span><h3>'+p+'</h3><div class="actions">'+v.slice(0,3).map((s,j)=>btn('vote'+i+j,s,(S().decisions[i]??0)===j?'primary':'tool')).join('')+'</div><p>'+why+'</p>'+tip('试玩观察　'+v[3])+memo('d'+i,'为什么选这个方案？')+'</section>').join('')+'</div>'}
+const recipeIds=[[8],[16],[56,16],[15,32],[12],[8,17],[61,22],[37],[58],[36,33],[60,24],[70,19]];
+function issues(){let all=entries(),has=i=>byId('r'+i)?.phase==='首版',problems=[],w=all.filter(t=>t.kind==='法宝'&&t.phase==='首版'&&t.weight>0&&t.id!=='r0');
+const ok=(kind,name)=>all.some(t=>t.id===catalog.find(r=>r.kind===kind&&r.name===name)?.id&&t.phase==='首版')
+if(!has(0))problems.push('青锋剑已移出，需另定无弹保底。')
+if(w.length<4)problems.push('可抽法宝不足四件，三匣后可能无法炼器。')
+if(!w.some(v=>['r8','r16'].includes(v.id)))problems.push('首匣两件怪器都不可用，推演会回退全池。')
+recipeIds.forEach((ids,i)=>{let recipe=catalog.filter(t=>t.kind==='组合')[i],r=byId(recipe.id);if(r.phase==='首版'){let miss=ids.filter(id=>!has(id)).map(id=>byId('r'+id).name);if(i<2&&!ok('奇物','余音铃'))miss.push('余音铃');if(miss.length)problems.push(r.name+' 缺少 '+miss.join('、'))}})
+if(ok('奇物','余音铃')&&!ok('异变','迟影'))problems.push('余音铃缺少迟影掉落来源。')
+if(ok('房间','听铃药圃')&&!ok('敌人','守莲妖鹿'))problems.push('采莲事件缺少守鹿。')
+if(!ok('首领','衔印犼'))problems.push('需要重设封门台结算对象。')
+return problems}
+function rangePage(){let all=entries(),arr=all.filter(r=>r.phase==='首版'),warn=issues();return head('版本编排　/　逐项取舍','首版清单','基准稿保留在开发计划里。这里按你的选择实时汇总，并检查部分预设依赖。新增条目和自写配方仍需人工核对。')+tip('<em>'+arr.length+' / '+all.length+' 个条目入选</em>　·　'+(warn.map(esc).join('　｜　')||'已检查的依赖齐全')+'　'+a('lab','去推演 →'))+box(bar('<h2>系统排期</h2>',a('plan','基准计划 →'))+'<div class="scopeGrid">'+topics.map(t=>'<label>'+a(t.id,t.title)+sfield('t_'+t.id,phases,phaseOf(t))+'</label>').join('')+'</div>')+kindList.map((k,i)=>box(bar('<h3>'+k+'　'+arr.filter(r=>r.kind===k).length+'</h3>',btn('kind'+i,'打开工坊 ↗'))+'<div class="actions">'+all.filter(r=>r.kind===k).map(r=>btn('toggle'+r.id,esc(r.name),r.phase==='首版'?'primary':'tool')).join('')+'</div>')).join('')+memo('demo','记录增删范围的理由')}
+function labPage(){let l=S().lab;return head('方案对照　/　纸面推演','平衡实验室','候选库按当前选项实时变化。完整模式假定图纸均已解锁，排除搁置、零权重和保底剑。这里不执行游戏逻辑。')+box(bar('<h2>三匣与一炉</h2>',a('decide','改首匣策略 →'))+'<div class="actions">'+sfield('pool',['首版','完整'],l.stage)+'<label>种子　<input id="seed" type="number" min="0" max="999999" value="'+l.seed+'"></label>'+btn('nextSeed','下一局')+'</div><div id="rolls"></div>')+box('<h2>操作参数试配</h2><div class="sliders">'+[['hp','初始生命',1,12,1],['roll','翻滚时长',200,500,10],['ifr','无敌时长',50,400,10],['cd','翻滚冷却',500,1400,10],['buffer','输入缓冲',0,150,5]].map(([id,n,min,max,step])=>'<label>'+n+'　<output id="o'+id+'">'+l[id]+'</output>'+(id==='hp'?'':' ms')+'<input type="range" min="'+min+'" max="'+max+'" step="'+step+'" data-slide="'+id+'" value="'+l[id]+'"></label>').join('')+'</div><div id="tune"></div>'+btn('keepTune','保存这组实验参数')+'<div class="prose">'+S().runs.map(para).join('')+'</div>')+memo('play','记录实机结果和建议')}
+function randomRun(seedNo,all,stage=S().lab.stage){
+let n=seedNo>>>0,rand=()=>((n=(Math.imul(n,1664525)+1013904223)>>>0)/4294967296);rand();let pool=all.slice(),prefer=ids=>{let r=pool.filter(v=>ids.includes(v.id));return r.length?r:pool},take=p=>{if(!p.length)return null;let i=rand()*p.reduce((n,v)=>n+v.weight,0),r=p.find(v=>(i-=v.weight)<0)||p.at(-1);pool=pool.filter(v=>v!==r);return r},mode=S().decisions[0]??0;
+let first=take(mode===0?prefer(['r8','r16']):pool),other=mode===2?take(pool):null,one=take(stage==='首版'?prefer(['r1','r2','r3']):pool),two=take(stage==='首版'?prefer(['r4','r5','r6']):pool);return [first,one,two,first&&one?take(pool):null,other]}
+function rolls(){let l=S().lab,pool=entries().filter(r=>r.kind==='法宝'&&r.weight>0&&r.id!=='r0'&&r.phase!=='搁置'&&(l.stage==='完整'||r.phase==='首版')),r=randomRun(l.seed,pool),freq={};for(let x=0;x<500;x++){let v=randomRun(l.seed+x,pool)[0];if(v)freq[v.id]=(freq[v.id]||0)+1}
+$('#rolls').innerHTML='<div class="lootgrid">'+r.slice(0,4).map((v,i)=>'<div><small>'+['首匣','第二匣','第三匣','炼掉前两件'][i]+'</small><h3>'+(v?btn('jump'+v.id,esc(v.name),'link'):'改补灵')+'</h3>'+para(v?.action||'候选不足，保留原物')+'</div>').join('')+'</div>'+tip('首匣 · '+choices[0][3+(S().decisions[0]??0)]+'　／　'+pool.length+' 件可抽。'+(r[4]?'另展示 '+esc(r[4].name)+'，本轮固定拿左件，未取项也记为已见。':'')+'首版二、三匣优先直攻和机关，缺项再回退全池。')+'<div class="space"><b>连续 500 个种子的首匣首位</b><p>'+Object.entries(freq).sort((a,b)=>b[1]-a[1]).slice(0,6).map(([id,n])=>esc(byId(id).name)+' '+(n/5).toFixed(1)+'%').join('　')+'</p><small>显示最多六项，仅统计展示结果，未模拟玩家偏好与跨局保底。</small></div>';tune()}
+function tune(){let v=S().lab;$('#tune').innerHTML=tip(v.ifr+30>v.roll?'无敌从第 30 ms 开始，窗口已越过翻滚结束点。请缩短无敌或延长翻滚。':'起手 30 ms　→　无敌 '+v.ifr+' ms　→　收招 '+(v.roll-v.ifr-30)+' ms　→　冷却余量 '+(v.cd-v.roll)+' ms。缓冲只排队一次，不延长无敌。')}
+function graphics(){let mode=S().lab.quality,idx=['响应','均衡','极致'].indexOf(mode);return head('技术与美术　/　样板验收','画质与手感','视觉目标由高质量风格化资产、可信的材质和运动中的可读性共同决定。以下是实验预算，尚无引擎对照跑分。')+photo(1)+box(bar('<h2>一间药圃，三套测试档</h2>','<div class="actions">'+['响应','均衡','极致'].map((x,i)=>btn('qual'+i,x,x===mode?'primary':'tool')).join('')+'</div>')+['1080p，目标 120 真实帧。先禁硬件光追，静态建筑烘焙、近景短阴影、反射探针。GPU 目标 7.5 ms，CPU 最慢关键线程目标 6 ms。','1440p 输出，目标 60 真实帧。UE 样板先测 DLSS 质量档与原生对照。反射优先给水池，硬件光追作为独立变量。GPU 目标 15 ms，CPU 最慢关键线程目标 10 ms。','4K 输出探索档，先对比质量与均衡超分。试开 Lumen 硬件光追和高精度反射，观察皮肤、湿石与屏风。守不住 60 真实帧先退反射，再退内部分辨率。'][idx]+'<div class="numbers">'+[['真实帧时',idx?'16.67 ms':'8.33 ms'],['压力场景','180 秒'],['插帧','验收关闭']].map(([k,v])=>'<div><small>'+k+'</small><b>'+v+'</b></div>').join('')+'</div><p>CPU 和 GPU 并行，不能把各自预算相加。优先检查真实帧时间 P95、P99、最大连续慢帧和点击到屏幕变化。总帧时间 P95 目标不高于对应预算，P99 不超过预算的 1.5 倍。另查首次加载。</p>')+
+box('<h2>技术选型的决策点</h2><div class="prose"><h3>01　Godot 保住玩法标尺</h3><p>保留 v0.9 作为手感参考。Forward+ 对照原生与 FSR 2.2，预烘焙建筑光照，限制阴影光源，水面用探针或局部屏幕空间反射。现有工程没有内置 DLSS 或硬件光追配置。<a target="_blank" rel="noreferrer" href="https://docs.godotengine.org/en/4.6/tutorials/3d/resolution_scaling.html">Godot 4.6 分辨率缩放 ↗</a></p><h3>02　UE5 先做一间可开的样板</h3><p>优先验证 UE5、DX12、官方匹配版本的 DLSS 插件以及 Lumen 硬件光追。先打包干净 Windows 包，再接入 Super Resolution 和 Reflex。帧生成单独开关，初始关。按硬件探测显示选项，重启后复核。<a target="_blank" rel="noreferrer" href="https://developer.nvidia.com/rtx/dlss">NVIDIA 插件与功能 ↗</a></p><h3>03　把钱花在会动的光上</h3><p>硬件光追优先验证药圃水面与铸室铜鼎。飞剑、弹幕和飘带不进入昂贵反射路径。用场景分组、剔除与粗糙度限制开销。非 RTX 测 TSR 及软件追踪，低档换探针；机关预警独立绘制。<a target="_blank" rel="noreferrer" href="https://dev.epicgames.com/documentation/en-us/unreal-engine/lumen-performance-guide-for-unreal-engine">Epic Lumen 性能指南 ↗</a></p></div>'.replaceAll('；','。'))+
+box('<h2>同机对照单</h2><div class="prose"><p>同资产、同镜头、同敌群脚本。样机用 RTX 4060 Laptop 级设备，记录驱动、独显选择、供电、功耗模式与分辨率。冷启动走一次，再热机各跑三次。记录 CPU、GPU、显存峰值和首次编译卡顿。</p><p>0–60 秒空场绕水，60–120 秒鹿冲锋和双列敌弹，120–180 秒连发、剑围、地刺和传送。保持同一组弹道。先关帧生成，依次测原生、仅超分、超分加硬件光追，再单测插帧。</p><p>用 240 fps 高速相机或延迟测量仪各采至少 30 次点击到首个出招像素的时间，报告中位和 P95。与同屏同输入基线相比，若 P95 恶化超过一帧或出现准星滞后，退一档并复查。高帧率下翻滚距离、受击次数和射速一致。</p><p>暂停逐帧查鹿角残影、敌弹重影、树影遮住地刺、翻滚后准星漂移。任一项导致误判就回退对应效果。切场缓存常用材质，低档先减远景与透明叠加。</p><p>只有在打包样板确实提升运动画面、符合帧时和输入预算，且单人搭房耗时可接受时，再决定正式迁移。未通过时保留 Godot 验证版，优先找出瓶颈。</p></div>'+memo('render','记录硬件、实际帧时、输入延迟与画质结论'))}
+function studioActions(k){
+if(k.startsWith('kind')){kind=kindList[+k.slice(4)];clearLookup();if(active==='vault')render(false);else location.hash='vault'}
+if(k.startsWith('jump')){chosen=k.slice(4);kind=byId(chosen).kind;clearLookup();modal.close();if(active==='vault')render();else location.hash='vault'}
+if(k==='clearLookup'){clearLookup();render(false)}
+if(k.startsWith('pick')){chosen=k.slice(4);shelfDraw();if(innerWidth<881)$('#record').scrollIntoView({block:'start'})}
+if(k==='writeRec')recordEdit(byId(chosen))
+if(k==='addRec'||k==='cloneRec'){let t=k==='cloneRec'?byId(chosen):{name:'',action:'',cost:'',unlock:'',pair:'',school:family==='所有门类'?'自拟':family,kind,damage:10,pellets:1,mag:6,weight:10,interval:.4,reload:1};recordEdit({...t,id:'u'+Date.now(),name:t.name?t.name+' · 副本':'',phase:'扩展'})}
+if(k==='discardRec')popup('确认放弃这条修改',para(byId(chosen).name)+btn('discardYes','确认','primary')+btn('close','取消'))
+if(k==='discardYes'){delete S().records[chosen];save();render(false)}
+if(k.startsWith('assign')||k.startsWith('toggle')){let one=k.startsWith('assign'),r=byId(one?chosen:k.slice(6)),phase=one?phases[+k.slice(6)]:r.phase==='首版'?'扩展':'首版';S().records[r.id]={...r,phase};save();if(one)shelfDraw();else render(false)}
+if(k.startsWith('vote')){S().decisions[k[4]]=+k[5];save();render(false)}
+if(k.startsWith('qual')){S().lab.quality=['响应','均衡','极致'][+k[4]];save();render(false)}
+if(k==='nextSeed'){S().lab.seed=(S().lab.seed+1)%1000000;$('#seed').value=S().lab.seed;save();rolls()}
+if(k==='keepTune'){let v=S().lab;if(v.ifr+30>v.roll)return notify('请修正无敌窗口');S().runs.unshift('种子 '+v.seed+'　生命 '+v.hp+'　翻滚 '+v.roll+' ms　无敌 '+v.ifr+' ms　冷却 '+v.cd+' ms　缓冲 '+v.buffer+' ms');save();render(false)}
+if(k==='newTask'){let v=$('#workText').value.trim();if(!v)return;S().tasks.push({stage:$('#workStep').selectedIndex,done:false,text:v});save();render(false)}
+if(k==='bundle')download('万象洞天-当前设计快照.json',JSON.stringify({format:'wanxiang-design-2',purpose:'策划快照，不直接覆盖游戏配置',settings:S().lab,decisions:choices.map((c,i)=>[c[0],c[3+(S().decisions[i]??0)],S().notes['d'+i]]),systems:topics.map(doc).map(t=>({...t,full:planOf(t),phase:phaseOf(t)})),items:entries(),warnings:issues(),jobs,tasks:S().tasks,progress:state.done},null,2))
+}
+document.addEventListener('input',e=>{let t=e.target;if(t.id==='lookup'){query=t.value;shelfDraw()}if(t.dataset.memo){S().notes[t.dataset.memo]=t.value;save()}if(t.dataset.slide){let k=t.dataset.slide;S().lab[k]=+t.value;$('#o'+k).textContent=t.value;tune();save()}})
+document.addEventListener('change',e=>{let t=e.target,k=t.id;if(k==='family'||k==='scope'){if(k==='family')family=t.value;else scope=t.value;shelfDraw()}
+if(k==='seed'||k==='pool'){if(k==='seed'){S().lab.seed=Math.min(999999,Math.max(0,Math.round(+t.value||0)));t.value=S().lab.seed}else S().lab.stage=t.value;save();rolls()}
+if(k.startsWith('t_')){S().phases[k.slice(2)]=t.value;save()}
+if(t.dataset.extra){S().tasks[+t.dataset.extra].done=t.checked;save()}
+})
+function moreJobs(){return box('<h2>个人排期</h2><div class="filters">'+sfield('workStep',stages,stages[0])+'<input id="workText" type="text" maxlength="150" placeholder="添加一项自己的任务">'+btn('newTask','＋ 添加','primary')+'</div><small>个人任务单独统计，保留原验收清单。</small>'+S().tasks.map((t,i)=>'<label class="tick"><input type="checkbox" data-extra="'+i+'" '+(t.done?'checked':'')+'>'+stages[t.stage]+'　'+esc(t.text)+'</label>').join(''))}
+function panels(){return '<div class="quick">'+[['vault','内容工坊',entries().length+' 条设计'],['range','首版清单',entries().filter(r=>r.phase==='首版').length+' 项入选'],['decide','主策决策室','8 项取舍'],['lab','平衡实验室','试抽 500 局'],['graphics','画质与手感','3 套对照']].map(([id,n,h])=>a(id,'<b>'+n+' ↗</b><small>'+h+'</small>','')).join('')+'</div>'}
+function chapter(t){return '<h3>完整游戏 · '+phaseOf(t)+'</h3>'+para(planOf(t))}
+function extraMd(){return ['## 主策取舍',...choices.map((c,i)=>c[0]+'　'+c[3+(S().decisions[i]??0)]+'　'+(S().notes['d'+i]||'')),'## 完整游戏设计',...topics.map(t=>'### '+t.title+' · '+phaseOf(t)+'\n'+planOf(t)),'## 内容工坊',...entries().map(t=>'### '+t.kind+' · '+t.name+' · '+t.phase+'\n'+[t.action,t.cost,t.unlock,t.pair].join('\n')+(t.kind==='法宝'?'\n'+Object.keys(numeric).map(k=>numeric[k]+' '+t[k]).join('　'):'')),'## 我的任务',...S().tasks.map(t=>(t.done?'[x] ':'[ ] ')+t.text),'## 实验记录',...S().runs,...Object.values(S().notes)].join('\n\n')}
+
+
+const $=s=>document.querySelector(s), esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])), key='wanxiang.director.v1',num=i=>String(i+1).padStart(2,'0'),get=id=>topics.find(t=>t.id===id),modal=$('#modal');
+const pages={home:'工作台总览',vault:'内容工坊',range:'首版清单',decide:'主策决策室',lab:'平衡实验室',graphics:'画质与手感',book:'策划全案',plan:'首版开发计划',library:'系统索引',inspire:'秘境灵感库',gallery:'美术方向',notes:'批注与试玩记录'},symbols=['◈','✧','☷','◇','⚗','◉','▤','☷','⊞','✧','▧','✎'];
+let state={done:{},notes:{},edits:{},status:{}},persist=true,active='home',filter='全部',term='',route=0,seed=1,flash;
+function validate(s){if(!s||!['done','notes','edits','status'].every(k=>s[k]&&typeof s[k]==='object'&&!Array.isArray(s[k])))throw Error('结构错误');
+const out={done:{},notes:{},edits:{},status:{}};
+for(const [k,v] of Object.entries(s.done))if(/^\d+-\d+$/.test(k)&&v===true)out.done[k]=true;
+for(let t of [...topics,{id:'journal'}]){let id=t.id;if(typeof s.notes[id]==='string')out.notes[id]=s.notes[id];if(['待讨论','已定稿','制作中','待验收','已验收'].includes(s.status[id]))out.status[id]=s.status[id];if(s.edits[id]&&['scope','next','test'].every(k=>typeof s.edits[id][k]==='string'))out.edits[id]={scope:s.edits[id].scope,next:s.edits[id].next,test:s.edits[id].test}}
+out.studio=checkedStudio(s.studio);return out}
+try{let d=localStorage.getItem(key);if(d)state=validate(JSON.parse(d))}catch{persist=false}
+function storage(){$('#storage').textContent=persist?'本机保存 · 数据管理':'临时记录 · 请导出'}
+function save(){try{localStorage.setItem(key,JSON.stringify(state));persist=true}catch{persist=false}storage()}
+function notify(s){clearTimeout(flash);$('#toast').textContent=s;$('#toast').style.display='block';flash=setTimeout(()=>$('#toast').style.display='none',2400)}
+const doc=t=>({...t,...state.edits[t.id]}),nDone=i=>jobs[i].filter((_,j)=>state.done[i+'-'+j]).length,current=()=>jobs.findIndex((a,i)=>nDone(i)<a.length),count=()=>jobs.reduce((n,a,i)=>n+nDone(i),0),total=jobs.flat().length;
+const btn=(id,title,c='tool')=>'<button class="'+c+'" data-do="'+id+'">'+title+'</button>',a=(id,title,c='link')=>'<a href="#'+id+'" class="'+c+'">'+title+'</a>',head=(k,t,p)=>'<div class="head"><div class="kicker">'+k+'</div><h1>'+t+'</h1><p>'+p+'</p></div>',bar=(l,r)=>'<div class="bar">'+l+r+'</div>',tag=(t,g=false)=>'<span class="tag '+(g?'gold':'')+'">'+t+'</span>',para=t=>'<p>'+esc(t)+'</p>',photo=i=>'<button class="photo" data-do="pic'+i+'"><img class="largepic" alt="'+artNames[i]+'" src="'+pics[i]+'"><span class="credit">查看概念图 ↗</span></button>';
+function nav(){$('#nav').innerHTML=Object.entries(pages).map(([k,v],i)=>a(k,'<i>'+symbols[i]+'</i>'+v+(k==='library'?'<small>'+topics.length+'</small>':''),'')).join('')+groups.map((g,i)=>'<details open><summary>'+g+'</summary>'+topics.map((t,j)=>t.group===i?a(t.id,'<i>'+num(j)+'</i>'+t.title,''):'').join('')+'</details>').join('')}
+function stagesBar(){return '<div class="stages">'+stages.map((s,i)=>a('plan/'+i,'<span>'+num(i)+'</span><div><b>'+s+'</b><small>'+nDone(i)+' / '+jobs[i].length+' 已勾选</small></div>',current()===i?'current':'')).join('')+'</div>'}
+function task(i){return '<section class="panel space" id="phase'+i+'">'+bar('<h2>'+num(i)+'　'+stages[i]+'</h2>',tag(nDone(i)+' / '+jobs[i].length))+'<div class="line"><i style="width:'+nDone(i)*100/jobs[i].length+'%"></i></div>'+jobs[i].map(([id,v],j)=>{let k=i+'-'+j;return '<div class="tick"><input type="checkbox" data-task="'+k+'" id="j'+k+'" '+(state.done[k]?'checked':'')+'><label for="j'+k+'">'+v+'</label>'+a(id,get(id).title+' ›')+'</div>'}).join('')+'<div class="hint"><em>过关条件　</em>'+gates[i]+'</div></section>'}
+function drawRoute(){let x=seed-1;let [first,second,last,extra]=randomRun(seed,entries().filter(t=>t.kind==='法宝'&&t.phase==='首版'&&t.weight>0&&t.id!=='r0'),'首版').map(t=>esc(t?.name));if(!last){$('#route').innerHTML=tip('首版候选不够开三匣。'+a('range','检查范围'));return}
+$('#route').innerHTML=bar('<h2>一局推演</h2>',btn('reroll','↻　换个开局','tool'))+'<div class="route"><b>留灯渡</b><i></i><b>回廊</b><i></i><b>移宫殿</b></div><p>你带着 <em>'+first+'</em> 和 <em>'+second+'</em>，剩 '+[3,5,2,4][x%4]+' / 6 血。进哪一阵？</p><div class="choices space">'+[1,2].map((i,j)=>'<button class="choice '+(route===i?'chosen':'')+'" data-do="gate'+i+'" aria-pressed="'+(route===i)+'"><img src="'+pics[i]+'" alt="'+artNames[i]+'"><h3 class="'+(j?'gold':'accent')+'">'+(j?'橙阵 · 铸室':'青阵 · 药圃')+'</h3><p>'+(j?'两器换一　或补灵':'采莲回两血　惊醒守鹿')+'</p></button>').join('')+'</div><div class="hint">'+(!route?'点击一座阵，看看这局的机会与代价。确认传送前可以回头取宝。':(route===1?'第三匣开出'+last+'。若采莲，把妖鹿引向收紧的地纹，借地刺打断冲锋。也可直接离开。':!extra?'炉中候选不足，保留原器改补灵。':'第三匣开出'+last+'。若把前两件投炉，这次示例会拿到满灵的'+extra+'。想保留原打法就选补灵。')+'<br><em>照壁前庭 → 封门台</em>　可自选挑战迟影，再战衔印犼。')+'</div><div class="bar space"><small>纸面推演 '+String(seed).padStart(2,'0')+'　·　示例组合，非实机</small>'+a('travel','传送规则 →')+'</div>'}
+function home(){let i=current();return '<section class="hero"><img src="'+pics[0]+'" alt="移宫殿"><div><div class="kicker gold">主策工作台　02　 /　3D 修仙射击肉鸽</div><h1>万象洞天</h1><p>世界很认真，修仙的人不太正常。</p><div class="actions">'+a('vault','打开内容工坊　→','primary')+a('book','阅读策划全案','soft')+'</div></div>'+btn('pic0','移宫殿　·　概念图 ↗','credit')+'</section>'+panels()+stagesBar()+'<div class="grid"><section id="route" class="panel"></section><div><div class="bar"><h2>当前里程碑</h2>'+a('plan','全部 '+total+' 项 →')+'</div>'+(i<0?'<p class="space">任务已全部勾选，请核对试玩记录。</p>':task(i))+'<section class="panel space stack">'+bar('<h3>主策待定</h3>',tag('首版提案',true))+'<p>首匣只出怪法宝，会不会很快失去惊喜？先让两种打法都被体验，再决定要不要混入常规法宝。</p>'+a('loot','查看掉落与保底 →')+'</section></div></div><div class="bar section"><h2>常用系统</h2>'+a('library','全部 '+topics.length+' 个专题 →')+'</div>'+['combat','weapons','level','travel','glitch','boss'].map(item).join('')}
+function item(id){let t=get(id);return a(id,'<span class="num">'+num(topics.indexOf(t))+'</span><b>'+t.title+'</b><p>'+t.brief+'</p><small>'+(state.status[id]||phaseOf(t))+'</small><i>›</i>','listitem')}
+function plan(){return head('基准稿　/　动态选择见首版清单','首版开发计划','每阶段只验证一个关键问题。进度按手动勾选统计，已完成 '+count()+' / '+total+' 项。')+stagesBar()+'<div class="two"><section class="panel prose"><h3>这版要交付</h3><p>七处空间，每局走六处。三次开匣，七件沿用、两件新增。三类普通敌人、一只变体鹿、一只独立首领。一种地刺、一座炉、一次可选异变和一件奇物。</p></section><section class="panel prose"><h3>体量失控时先砍什么</h3><p>先砍支线对白、额外编队与奇物特例，再缩短前庭。保住首匣惊喜、回头补拿、两阵真实差异和首领结算。商店、局外养成与双世界留待以后。</p></section></div>'+roadmap()+moreJobs()+jobs.map((_,i)=>task(i)).join('')+'<div class="hint">下一个可玩版本先停在阶段 02。用同一间房测试开匣前后是否主动换打法，再决定是否投入后面三阶段。</div>'}
+function table(t){if(!['weapons','enemy'].includes(t.id))return '';let w=t.id==='weapons',data=w?baseline.guns.map(g=>[g.B,g.pattern,g.damagePerHit+' × '+g.countPerTrigger,g.interval,g.magazine,g.reload,g.range,g.rule]):baseline.enemies.map(e=>[e.B,e.factionB,e.hp,e.attack]);return '<section class="panel space"><h3>v0.9 配置快照</h3><small>时间按秒，距离按米。未计额外效果，非最终平衡值。</small><div class="scroll"><table><tr>'+(w?['法宝','弹道','单伤 × 数量','间隔','匣量','回气','射程','规则']:['名称','阵营','血量','起手与行为']).map(h=>'<th>'+h+'</th>').join('')+'</tr>'+data.map(r=>'<tr>'+r.map(v=>'<td>'+esc(v)+'</td>').join('')+'</tr>').join('')+'</table></div></section>'}
+const parts=[['base','原型现状'],['scope','首版安排'],['next','后续储备'],['test','如何验收']];
+const block=(t,k)=>'<h3>'+parts.find(p=>p[0]===k)[1]+'</h3>'+para(t[k]);
+const note=(id,ph)=>'<textarea data-note="'+id+'" aria-label="主策批注" placeholder="'+ph+'">'+esc(state.notes[id])+'</textarea>';
+function detail(t){let id=t.id,pic=({art:0,travel:0,event:1,traps:1,enemy:1,npc:2,forge:2,glitch:2})[id];return head(groups[t.group]+'　/　'+num(topics.indexOf(get(id))),t.title,t.brief)+(t.id==='weapons'?a('vault','打开可编辑法宝库 →','primary'):'')+'<div class="grid"><div class="panel prose">'+bar(tag(t.step<0?'后续再做':'阶段 '+num(t.step)+' · '+stages[t.step]),btn('edit',state.edits[id]?'修改我的方案':'编辑方案'))+'<div class="hint">'+(state.edits[id]?'当前显示我的修订。':'首版范围、数值和验收条件为讨论稿。')+'</div>'+chapter(t)+parts.map(([k])=>block(t,k)).join('')+'</div><div class="stack sticky">'+(pic!=null?photo(pic):'')+'<div class="panel">'+bar('<h3>主策批注</h3>','<select id="status" aria-label="策划状态">'+['待讨论','已定稿','制作中','待验收','已验收'].map(s=>'<option '+(state.status[id]===s?'selected':'')+'>'+s+'</option>').join('')+'</select>')+note(id,'记录取舍、疑问与试玩反馈…')+'<small>自动保存在当前浏览器，备份可跨设备迁移。</small></div><div class="actions">'+t.links.map(s=>a(s,get(s).title+' ↗','tool')).join('')+'</div></div></div>'+table(t)}
+function book(){return head('主策案　/　连续阅读','夺宝散修','纯修仙、开匣换打法、秘境内自由回头与跨秘境择阵为方向。下文的具体数值和新增内容为首版提案，个人修订会同步显示。')+panels()+box('<h2>完整局 · 五重洞天</h2><p>归灯外府 → 听铃药圃或百炼沉坊 → 缄名书狱 → 倒悬雷泽 → 不归天枢。暗层无主灯市可以不进。先拿到一件改变打法的法宝，再让世界记住你怎么用它。</p>'+a('vault','浏览法宝、人物、房间与首领 →'))+'<div class="panel prose"><h3>已经定下的方向</h3><p>世界很认真，修仙的人不太正常。人物清秀，妖魔夸张又有一丝怪异。法宝有趣比单纯更强更重要。保留 Glitch，用洞天异变解释规则失常。</p><h3>一局的节奏假设</h3><p>0–1 分钟留灯渡拿到首匣。1–4 分钟回廊试招、回头拿漏掉的物品。4–5 分钟移宫殿择阵。5–9 分钟在药圃或铸室取得第三匣。9–11 分钟决定是否挑战迟影。11–15 分钟打首领、结算、再开。</p><h3>原型和目标</h3><p>以 v0.9《听雨客栈》为技术基线。新首版验证开匣能否改变择路，完整地图随机拼接和持久成长延后。</p></div><div class="actions space">'+groups.map((s,i)=>a('book/'+i,s,'tool')).join('')+'</div>'+groups.map((g,i)=>'<h2 id="phase'+i+'" class="section">'+num(i)+'　'+g+'</h2>'+([0,2,3].includes(i)?photo(({0:0,2:1,3:2})[i]):'')+topics.filter(t=>t.group===i).map(doc).map(t=>'<section class="panel prose space">'+bar('<h2>'+t.title+'</h2>',a(t.id,'批注与修订 →'))+'<div class="hint">'+t.brief+'</div>'+chapter(t)+parts.map(([k])=>block(t,k)).join('')+'</section>'+table(t)).join('')).join('')}
+function library(){let options=['全部','首版','后续','有修订',...groups],list=topics.filter(t=>filter==='全部'||(filter==='首版'?phaseOf(t)==='首版':filter==='后续'?phaseOf(t)!=='首版':filter==='有修订'?state.edits[t.id]||S().plans[t.id]:groups[t.group]===filter));return head('系统目录　/　'+topics.length+' 个专题','系统索引','点击专题查看现状、范围、依赖和验收条件。状态可在专题内手动维护。')+'<div class="tabs">'+options.map((s,i)=>btn('filter'+i,s,s===filter?'on':'')).join('')+'</div>'+(list.map(t=>item(t.id)).join('')||'<div class="empty">还没有修改过的方案。</div>')}
+function inspire(){return head('取材　/　危险房间','看得见诱惑，猜不透代价','《凡人修仙传》的设定只用作题材参考。左侧为读者百科整理的线索，具体房间、名字和机制均为本项目提案。')+refs.map(([k,kind,ref,txt,url,name,rule,risk],i)=>'<section class="panel space prose">'+bar('<h2>'+num(i)+'　'+name+'</h2>',tag(i===1?'首版提案':'储备',i!==1))+'<div class="two space"><div><h3>'+ref+' · '+kind+'</h3><p>'+txt+' <a href="https://rmji.wiki/'+(i===1?'':'zh/')+url+'/" target="_blank" rel="noopener noreferrer">查看参考 ↗</a></p></div><div><h3>'+k+'</h3>'+para(rule)+para(risk)+'</div></div></section>').join('')+'<div class="hint">强度安排建议　首次出现只教一种威胁，第二次允许玩家利用它，第三次再叠一层压力。任何风险都要给一条退出或反制路径。</div>'}
+function gallery(){return head('美术档案　/　方向已认可','洞天四景','四张新版 AI 概念图用于讨论造型、色彩和镜头。实际渲染与游戏界面以后续实机为准。')+artNames.map((n,i)=>'<section class="panel space stack">'+bar('<h2>'+n+'</h2>',a(['travel','event','forge','inspire'][i],'房间规则 ↗'))+photo(i)+para(artNotes[i])+(i<3?btn('old'+i,'对照初稿'):'')+a('graphics','画面验收与性能预算 ↗')+'</section>').join('')}
+function notes(){return head('策划日志　/　本机','批注与试玩记录','专题中的批注与方案修订会汇总在这里。导出进度可迁移到另一台设备。')+'<section class="panel">'+bar('<h3>试玩手记</h3>',btn('template','插入试玩模板'))+note('journal','记一次试玩，或写下下一个想验证的问题…')+'</section>'+topics.filter(t=>state.notes[t.id]||state.edits[t.id]||state.status[t.id]).map(t=>'<section class="panel prose space">'+bar(a(t.id,t.title+' →'),tag((state.status[t.id]||'待讨论')+(state.edits[t.id]?' · 已修订':'')))+para(state.notes[t.id])+'</section>').join('')}
+function render(reset=true){let [id,x]=location.hash.slice(1).split('/');active=get(id)||Object.hasOwn(pages,id)?id:'home';let t=get(active);document.body.classList.remove('open');modal.close();let name=t?.title||pages[active];document.title=name+' · 万象洞天';$('#crumb').innerHTML='<span class="parent">'+(t?groups[t.group]:'万象洞天')+'</span><i>/</i>'+name;
+document.querySelectorAll('nav a').forEach(el=>{let yes=el.hash==='#'+active;el.classList.toggle('active',yes);if(yes&&el.closest('details')){el.closest('details').open=true;el.scrollIntoView({block:'nearest'})}});
+$('#main').innerHTML=(t?detail(doc(t)):({home,library,plan,book,notes,inspire,gallery,vault:shelves,range:rangePage,lab:labPage,decide:decisionPage,graphics})[active]())+'<footer>万象洞天　/　工作代号　·　原型依据为 v0.9《听雨客栈》说明与配置快照　·　概念图与开发提案不代表实机进度</footer>';if(active==='home')drawRoute();if(active==='vault')shelfDraw();if(active==='lab')rolls();if(reset){window.scrollTo(0,0);if(/^\d$/.test(x))$('#phase'+x)?.scrollIntoView()}}
+function popup(title,body,light=false){modal.className=light?'light':'';modal.innerHTML=bar('<h2>'+title+'</h2>',btn('close','×','icon'))+'<div class="space">'+body+'</div>';if(!modal.open)modal.showModal()}
+function search(){let q=$('#query').value.trim().toLowerCase(),rows=[];if(q)for(let r of entries())if([r.name,r.kind,r.school,r.action,r.unlock,r.pair,r.cost].join(' ').toLowerCase().includes(q))rows.push(btn('jump'+r.id,esc(r.name)+'　<small>'+r.kind+' · '+esc(r.school)+'</small>','result'));for(let [k,v] of Object.entries(pages))if(q&&v.includes(q))rows.push(a(k,v,'result'));for(let t of topics.map(doc)){let extra=t.id==='weapons'?baseline.guns:t.id==='enemy'?baseline.enemies:t.id==='event'?refs:[],v=[groups[t.group],t.title,t.brief,planOf(t),t.base,t.scope,t.next,t.test,state.notes[t.id],...extra.map(x=>Object.values(x).join(' '))].find(s=>s&&s.toLowerCase().includes(q));if(v){let i=Math.max(0,v.toLowerCase().indexOf(q)-12);rows.push(a(t.id,t.title+'　<small>'+esc(q?v.slice(i,i+52):t.brief)+'</small>','result'))}}jobs.forEach((stage,i)=>stage.forEach(([,v])=>{if(q&&v.includes(q))rows.push(a('plan/'+i,'开发任务　'+v,'result'))}));$('#results').innerHTML=rows.join('')||'<p class="empty">没有匹配项，可以试试「地刺」或「青锋剑」。</p>'}
+function download(name,raw){let el=document.createElement('a');el.href=URL.createObjectURL(new Blob([raw],{type:'application/octet-stream'}));el.download=name;document.body.append(el);el.click();el.remove();setTimeout(()=>URL.revokeObjectURL(el.href),5000)}
+function md(){return ['# 万象洞天 · 策划案','配置基线为 v0.9，新内容为提案。',...topics.map(doc).map(t=>['## '+t.title,t.brief,...parts.map(([k,l])=>'### '+l+'\n'+t[k]),'主策批注　'+(state.notes[t.id]||'—')].join('\n\n')),'## 开发计划',...jobs.map((v,i)=>'### '+stages[i]+'\n'+v.map(([,s],j)=>'- ['+(state.done[i+'-'+j]?'x':' ')+'] '+s).join('\n')+'\n\n'+gates[i]),'## 试玩记录',state.notes.journal].join('\n\n')}
+let imported;
+function act(k){studioActions(k);
+if(k==='menu'){document.body.classList.toggle('open');if(document.body.classList.contains('open'))document.querySelector('nav a.active')?.scrollIntoView({block:'nearest'})}
+if(k==='close')modal.close();
+if(k==='find'){popup('搜索工作台','<input type="text" id="query" placeholder="输入法宝、房间、机制或批注…" aria-label="关键词"><div id="results"></div>');$('#query').focus();search()}
+if(k.startsWith('filter')){filter=['全部','首版','后续','有修订',...groups][+k.slice(6)];render(false)}
+if(k.startsWith('old')){let i=+k.slice(3);popup('初稿 · '+artNames[i],'<img alt="初稿" src="'+pics[i+4]+'">',true)}if(k.startsWith('pic')){let i=+k.slice(3);popup(artNames[i],'<img alt="'+artNames[i]+'" src="'+pics[i]+'">'+para(artNotes[i]),true)}
+if(k.startsWith('gate')){route=+k.slice(4);drawRoute()}
+if(k==='reroll'){seed=seed%18+1;route=0;drawRoute()}
+if(k==='template'){let n=$('[data-note=journal]');n.value+=(n.value?'\n\n':'')+new Date().toLocaleDateString()+'　版本 / 种子 / 玩家\n首匣用时与第一次换器　\n回头原因与择阵依据　\n死亡来源与重开意愿　\n实际表现、预期与复现步骤　\n下一次只改一件事　';n.dispatchEvent(new Event('input',{bubbles:true}));n.focus();n.scrollTop=n.scrollHeight}
+if(k==='edit'){let t=doc(get(active));popup('修订 · '+t.title,'<label>完整游戏设计<textarea id="efull">'+esc(planOf(t))+'</textarea></label>'+parts.slice(1).map(([id,l])=>'<label>'+l+'<textarea id="e'+id+'">'+esc(t[id])+'</textarea></label>').join('')+'<div class="actions">'+btn('commit','保存修订','primary')+btn('resetEdit','载入原提案')+btn('close','取消')+'</div>')}
+if(k==='resetEdit')$('#efull').value=longPlan[active];if(k==='resetEdit')parts.slice(1).forEach(([id])=>$('#e'+id).value=get(active)[id]);
+if(k==='commit'){if($('#efull').value===longPlan[active])delete S().plans[active];else S().plans[active]=$('#efull').value;let v={};for(let [id] of parts.slice(1))v[id]=$('#e'+id).value;if(Object.keys(v).every(k=>v[k]===get(active)[k]))delete state.edits[active];else state.edits[active]=v;save();render(false);notify(persist?'修订已保存':'浏览器未保存，请导出备份')}
+if(k==='backup')popup('备份与导出','<div class="stack"><p>任务进度、策划状态、批注与方案修订只保存在当前浏览器。移动 HTML、换设备或清缓存前请导出 JSON 备份。网页和本地版不会自动同步。</p><div class="actions">'+btn('json','导出 JSON 备份','primary')+btn('md','导出 Markdown 策划案')+btn('bundle','导出完整设计快照')+'</div><h3>恢复备份</h3><p>选择工作台导出的 JSON 文件，确认后覆盖本机记录。</p><input id="import" type="file" accept=".json"><div id="check"></div></div>');
+if(k==='json')download('万象洞天-工作台备份.json',JSON.stringify({schema:key,state},null,2));
+if(k==='md')download('万象洞天-策划案.md',md()+'\n\n'+extraMd());
+if(k==='restore'&&imported){state=imported;save();render(false);notify(persist?'已恢复备份':'仅在当前页面恢复，请检查浏览器存储')}
+}
+document.addEventListener('click',e=>{let el=e.target.closest('[data-do]');if(el)act(el.dataset.do);let link=e.target.closest('a[href^="#"]');if(link){modal.close();document.body.classList.remove('open');if(link.hash===location.hash)render()}if(e.target===modal&&e.clientX<modal.getBoundingClientRect().left)modal.close()})
+document.addEventListener('input',e=>{let t=e.target;if(t.id==='query')search();if(t.dataset.note){state.notes[t.dataset.note]=t.value;save()}})
+document.addEventListener('change',async e=>{let t=e.target;if(t.dataset.task){let k=t.dataset.task,y=t.getBoundingClientRect().top;if(t.checked)state.done[k]=true;else delete state.done[k];save();render(false);let b=$('#j'+k);if(b){window.scrollBy(0,b.getBoundingClientRect().top-y);b.focus({preventScroll:true})}}
+if(t.id==='status'){state.status[active]=t.value;save()}
+if(t.id==='import'){imported=null;let check=$('#check');check.textContent='';try{let file=t.files[0];if(!file||file.size>1e7)throw Error();let o=JSON.parse(await file.text());if(o.schema!==key)throw Error();imported=validate(o.state);check.innerHTML='<p>包含 '+Object.keys(imported.done).length+' 项勾选、'+Object.keys(imported.notes).length+' 条笔记和 '+Object.keys(imported.edits).length+' 项修订。</p><div class="actions space">'+btn('restore','确认覆盖本机记录','primary')+btn('close','取消')+'</div>'}catch{check.textContent='文件无法识别，原记录已保留。'}}})
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.body.classList.remove('open');if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'&&(!modal.open||$('#query'))){e.preventDefault();act('find')}if(e.key==='Enter'&&e.target.id==='query')$('#results .result')?.click()})
+window.addEventListener('hashchange',()=>render());nav();storage();render();
+
+function roadmap(){return '<section class="panel space stack"><div class="bar"><h2>首版动线</h2>'+a('level','房间规则 →')+'</div><div class="pathmap"><div>'+a('combat','留灯渡','mapcell')+' ⇄ '+a('loot','回廊','mapcell')+' ⇄ '+a('travel','移宫殿','mapcell')+'</div><span>↓　选定一阵，单向传送</span><div>'+a('event','听铃药圃','mapcell accent')+'　或　'+a('forge','铸室','mapcell gold')+'</div><span>↕　同一秘境可折返</span><div>'+a('glitch','照壁前庭','mapcell')+'　→　'+a('boss','封门台','mapcell')+'</div></div><div class="hint">每间房只承担一个新问题。回廊检查回访，移宫殿检验决策，支路兑现承诺，前庭给一次主动冒险，首领让玩家把学过的招用出来。</div></section><section class="panel space prose"><h3>单人怎么排工</h3><p>先做灰盒和可重复的种子，再把一间房打磨到目标画面。每次只推进一个可试玩改动，保留前一份可运行包。结束时记录本次改动、实际耗时、复现种子和下一步。</p><p>阶段 01 核对原型与脚本。阶段 02 先让鹅或砖其中一件跑通，再接第二件做对照。完成后用实耗估算每件法宝和每间房的成本，再排阶段 03–05。首版暂不承诺日期。</p><p>每轮回顾只处理影响继续试玩的问题。卡关、重复结算和存档损坏优先，其次处理读不清的攻击，再安排装饰与新内容。</p></section>'}
+</script></body></html>
